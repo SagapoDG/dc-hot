@@ -1,12 +1,60 @@
 {
- "generated_at": "2026-11-30T09:31:26.850034+08:00",
- "count": 134,
+ "generated_at": "2026-11-30T18:57:48.271139+08:00",
+ "count": 131,
  "highlight_count": 30,
  "errors": [
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168"
+  "36氪: not well-formed (invalid token): line 10, column 168",
+  "cnBeta: The read operation timed out"
  ],
  "items": [
+  {
+   "title": "Odido faces potential class-action lawsuit over data breach",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbnBQNVNiVmhtYzA1U0RnMlVCY1EtM3BNSGQxaDctV01PVjRMNGY0My1pVGlTUXpHRUExekZLSWJpRnZ4UXpsdHUyS0FzcmRoQWM4MUY3UXJMQjU4dU5oUTB0Z29sSFM1MjNWVERzdkJ6TG1vejUwbGU2SXk4TVZIUm1CTXNUenN4dzNlQVdXeUYtTWRDbzFZLUdhTkVycEJwQS1RZQ?oc=5",
+   "summary": "",
+   "time": "2026-11-30T17:00:25+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "Telecompaper",
+    "NY Daily Record",
+    "GovTech"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 13.9,
+   "hot": true,
+   "tags": [
+    "data breach",
+    "lawsuit"
+   ],
+   "importance": 12.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "KT Skylife约7万条客户信息泄露……个人信息保护委员会作出制裁决定仅16天后",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4dmkyQ2liVkxTdHA1eTY2QV9hcmUtYk8tbUxlS1FSNkFxMFJUYWFWdldqZHhtcFlNS2VOenRTNXVfN2VMX3FHYlRPYVNwZTMzQWRhcXVhVzE3MUxXNUQ3YzRpZU4?oc=5",
+   "summary": "",
+   "time": "2026-11-30T16:47:42+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "아시아경제"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 10.9,
+   "hot": true,
+   "tags": [
+    "个人信息",
+    "裁决",
+    "泄露"
+   ],
+   "importance": 9.5,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
   {
    "title": "Denmark's AI bill lets ministers limit privacy rights, data watchdog warns",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmRIaFREVDl2eXpYS2h2WHVzWVAyb25CNXMxek5lOE10QmdIVGdCY0kxQlo5dWV4REp3SzZHVFl5YUE5ZVZDYTNadGR4MGYyV2RPTmRJeVpBdlRuV2ZCcXk5dC1xSWNrc2NPNlppV2VGVUJBQmNLU3J6T3FGMFI1Y3UwWDZpbmdCemxLNFFpNW5wZTJW?oc=5",
@@ -18,7 +66,7 @@
    ],
    "region": "国际",
    "category": "个人信息保护",
-   "heat": 7.7,
+   "heat": 7.1,
    "hot": false,
    "tags": [
     "privacy"
@@ -27,6 +75,69 @@
    "kw_score": 2.0,
    "weight": 2.0,
    "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
+  },
+  {
+   "title": "《山东省数据条例》明起施行：要求网络平台禁止算法歧视，不得“大数据杀熟”",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yWTA2SkFVc0JBckNJSnhENVVPZDlCZVJXa1R2RTRVWjhqdS1mVmdvbVppenhTTm15VFY0Wk5RNnVmZXhIRHlKZmZhZlpfOU83UjV4NGtlY0k4UXZVbW9CbXcxVmp6QTV0MllPZm9hc3NHM2pkZmJhNFlqQkV5SW8?oc=5",
+   "summary": "",
+   "time": "2026-11-30T11:54:38+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "新浪财经"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 6.6,
+   "hot": false,
+   "tags": [
+    "条例"
+   ],
+   "importance": 3.0,
+   "kw_score": 1.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "山东省数据条例12月1日施行 明确禁止大数据杀熟",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90S3Q0ZTA3NWVJQ0VqVW9WMG14eUI2ZzIxSHNjRTdDQUV2M1RwRUF2S3BqMHRRRWFkSWlKRDZUaGpkeW5ZOTNaTnVhMW8?oc=5",
+   "summary": "",
+   "time": "2026-11-30T12:36:55+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "www.itsdw.cn"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 6.6,
+   "hot": false,
+   "tags": [
+    "条例"
+   ],
+   "importance": 3.0,
+   "kw_score": 1.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "山东禁止算法歧视：平台不得利用数据优势实施差别待遇|山东省大数据局|山东省数据条例|算法歧视_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aT1V1b1NOYlNxcnl3MmRHdFhLLTFWd3lXQURaVEtXcDNKMWFiUFRpX3pNUllrVUpaRlZuSm9qWExreFlRS3hJOXc4Rm8wdkFMZU1kZVBMZGtucVB2RGNiMGVCWQ?oc=5",
+   "summary": "",
+   "time": "2026-11-30T12:00:00+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "新浪网"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 6.6,
+   "hot": false,
+   "tags": [
+    "条例"
+   ],
+   "importance": 3.0,
+   "kw_score": 1.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
    "title": "Somalia cybersecurity bill clears Upper House by 27 votes to none",
@@ -39,7 +150,7 @@
    ],
    "region": "国际",
    "category": "行业实践",
-   "heat": 6.5,
+   "heat": 6.0,
    "hot": false,
    "tags": [
     "cybersecurity"
@@ -48,6 +159,48 @@
    "kw_score": 1.0,
    "weight": 2.0,
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "楼宇数据如何进入AI训练场？国家数据局十二项举措释放新信号",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95aHRKb0dBUHJENjN4VDJUT3A5NFhyYWFpX1d2QUlDNzVqYlZVU3VkTW9va2R2blI0WjRfb0U3VlpuNTBtd1NrdTROR0xqWXZuLWFtbUlTMVVLOF85ZjRNeg?oc=5",
+   "summary": "",
+   "time": "2026-11-30T09:54:05+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "千家网"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 5.5,
+   "hot": false,
+   "tags": [],
+   "importance": 2.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "Data Breach Class Action Lawsuit Settlements Reached Record Levels in 2025",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUFNDSFFKdDN2cXBEc0dGZ19oOWFtYy1lcUFBQ0pCMUR4NTBIZy1INHFObE53NXpoaHMzWHkxMW5ZWXktS09uOG1PZ3hEbGtuRGh5aHUtX3ItdlFFSmlDLVRid0FlaGhhZVJfR2JzLWR0WUxLS2tZYWFWSXI1QThyY2lNd1JIYzJDUnRtLVRwTE1LM1plNy1YTVQ4OVBiNkVaa3c3TlIteHRGbjcyaWhQSS03eUJtUXZHNWZiY2x2LW9ybGlLZFFndnRiVENPVG9p?oc=5",
+   "summary": "",
+   "time": "2026-11-29T21:42:12+08:00",
+   "date": "2026-11-29",
+   "sources": [
+    "The D&O Diary"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 12.8,
+   "hot": true,
+   "tags": [
+    "class action",
+    "data breach",
+    "settlement"
+   ],
+   "importance": 12.5,
+   "kw_score": 8.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
    "title": "AI版权诉讼警示：训练数据合规如何影响开发者的成本与模型选型",
@@ -60,7 +213,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 11.9,
+   "heat": 11.4,
    "hot": true,
    "tags": [
     "数据合规",
@@ -83,7 +236,7 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 11.7,
+   "heat": 11.2,
    "hot": true,
    "tags": [
     "enforcement",
@@ -96,6 +249,28 @@
    "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
   },
   {
+   "title": "数据合规",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vaTUzTG84LTItS1U1VkRQT1czaVh5cXhEbzBvTHh2Nml2RW9BSnktbWNVd1Vya1pWR0FkMVp5V19Qa1lQaWczVnY4eXR4WEREaGNFOA?oc=5",
+   "summary": "",
+   "time": "2026-11-29T23:16:54+08:00",
+   "date": "2026-11-29",
+   "sources": [
+    "Sohu"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 9.9,
+   "hot": true,
+   "tags": [
+    "数据合规",
+    "合规"
+   ],
+   "importance": 7.0,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
    "title": "Perplexity Comet Browser Privacy Class Action Lawsuit",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUduRFBmX3pNcUVrVWI4UklaODRRTlhWWEs4SXQxYXl4dllWTXJuY0k0RVRxTk5JZFhLcTBGRlp5dkNZek5tZTN4OE9ERHBESmNscVczR1R5ZXJaakVZNlcyWE5lVDdRcW5zZDgxOFFDOUlMVGhrLWhXRS1JV19BbkhRcklRM3FQUDY4a0w4YWVfYmxJcmxHOEVySU1JMEVITHFGOEtn?oc=5",
    "summary": "",
@@ -106,7 +281,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.4,
+   "heat": 9.9,
    "hot": true,
    "tags": [
     "class action",
@@ -119,28 +294,6 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "数据合规",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vaTUzTG84LTItS1U1VkRQT1czaVh5cXhEbzBvTHh2Nml2RW9BSnktbWNVd1Vya1pWR0FkMVp5V19Qa1lQaWczVnY4eXR4WEREaGNFOA?oc=5",
-   "summary": "",
-   "time": "2026-11-29T23:16:54+08:00",
-   "date": "2026-11-29",
-   "sources": [
-    "Sohu"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 10.4,
-   "hot": true,
-   "tags": [
-    "数据合规",
-    "合规"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
    "title": "Boston Scientific Data Breach Class Action Lawsuit",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUmZlWlQybENxcHdxYU9iaXZuc3NHM05lU1MyTFVqMktMOFBxQVY1T3dOaWxUblQ4dVNGTlBNWUktdHBfYXNyT1JYX184UVFWUm1Ga2hMRzJvRndHMVgxb1lFQVpDazFjeHBZWUoyb2JMZ0dOLU85X3NkOWQ0QWticG80TWlLdTVDdWJ6dlVYdnJsUWNFT2czVHpxUnVybTh3T0Y4dkxYV0kyQQ?oc=5",
    "summary": "",
@@ -151,8 +304,8 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.3,
-   "hot": true,
+   "heat": 9.8,
+   "hot": false,
    "tags": [
     "class action",
     "data breach",
@@ -174,7 +327,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.3,
+   "heat": 7.8,
    "hot": false,
    "tags": [
     "data breach",
@@ -196,7 +349,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 4.8,
+   "heat": 4.2,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -215,7 +368,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 4.2,
+   "heat": 3.7,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -234,7 +387,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 4.2,
+   "heat": 3.7,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -253,7 +406,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.8,
+   "heat": 8.3,
    "hot": false,
    "tags": [
     "class action",
@@ -276,7 +429,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.0,
+   "heat": 6.5,
    "hot": false,
    "tags": [
     "裁决",
@@ -298,7 +451,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.8,
+   "heat": 6.3,
    "hot": false,
    "tags": [
     "data breach",
@@ -320,7 +473,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.1,
+   "heat": 5.6,
    "hot": false,
    "tags": [
     "诉讼",
@@ -342,7 +495,7 @@
    ],
    "region": "国际",
    "category": "立法监管",
-   "heat": 5.8,
+   "heat": 5.3,
    "hot": false,
    "tags": [
     "data protection"
@@ -363,7 +516,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 5.1,
+   "heat": 4.6,
    "hot": false,
    "tags": [
     "监管"
@@ -384,7 +537,7 @@
    ],
    "region": "国际",
    "category": "安全事件",
-   "heat": 2.3,
+   "heat": 1.8,
    "hot": false,
    "tags": [],
    "importance": 1.5,
@@ -449,7 +602,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.6,
+   "heat": 6.1,
    "hot": false,
    "tags": [
     "data breach",
@@ -471,7 +624,7 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 5.4,
+   "heat": 5.0,
    "hot": false,
    "tags": [
     "sanction",
@@ -493,7 +646,7 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 5.4,
+   "heat": 5.0,
    "hot": false,
    "tags": [
     "sanction",
@@ -515,7 +668,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 4.4,
+   "heat": 4.0,
    "hot": false,
    "tags": [
     "条例",
@@ -537,7 +690,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 4.2,
+   "heat": 4.0,
    "hot": false,
    "tags": [
     "数据要素"
@@ -579,7 +732,7 @@
    ],
    "region": "国内",
    "category": "立法监管",
-   "heat": 3.1,
+   "heat": 3.0,
    "hot": false,
    "tags": [
     "征求意见"
@@ -588,63 +741,6 @@
    "kw_score": 1.0,
    "weight": 2.0,
    "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
-  },
-  {
-   "title": "国家数据局：支持人工智能企业加大数据投入",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZX1g5VXlNWWlrdWRRS0R6b2NLaldEMy1lY1JYSUY0U09uRE5OYlE0Z2t3MHdCcWs2T1RueEtGcVg1UDRiN1Zmc21TX1k3QXRhWlNFb04ybFJfbVR5ZzdtSjNJczFrVmtFTG5GVDFxQTRQQQ?oc=5",
-   "summary": "",
-   "time": "2026-11-27T17:35:45+08:00",
-   "date": "2026-11-27",
-   "sources": [
-    "手机新浪网"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 2.4,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "IT服务概念强势拉升，国家数据局提出推动数据产权制度在人工智能用数领域运用丨异动情报",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdk41N1VURGE1elVmeEVZN2FEUVJRYUlOR0E2QVNLSVoxdjNjNEpRS0ktM3lvYUxkOGhBbWpydHF4VkRMR1BuVC1pYS1pb0JiSWRCQmpsVDZNaUQ5UHRkN2RZNG9XOFgyR2x4MFRISXBNREo2UVUxQXVxSUZnclNuMm5RQlZ1VTNxQW00TURadw?oc=5",
-   "summary": "",
-   "time": "2026-11-27T10:45:00+08:00",
-   "date": "2026-11-27",
-   "sources": [
-    "21财经"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 2.1,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "国家数据局拟完善数据规则！AI用数确权与付费机制有望明确(附股)",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0WVRYbjN5QW54NFBUb1EzYjY5MEp5VHZXbEd2N3poLVdYQ3Z2VHVpaDl6VGs3WUs3REJxUVB0MG9aWUdLUkRjUWNKZ1hyWFpIRFByc1FGcjZFTEVVS2NFUWE2b29HUQ?oc=5",
-   "summary": "",
-   "time": "2026-11-27T11:26:09+08:00",
-   "date": "2026-11-27",
-   "sources": [
-    "东方财富"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 2.1,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
    "title": "国家数据局拟进一步完善数据规则赋能人工智能创新发展_中央部委动态_首都之窗",
@@ -666,13 +762,13 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "国家数据局拟完善数据规则！AI用数确权与付费机制有望明确(附股)",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1md1lmalpRd1ZTUkFmbXBBRWxraVpQdjVkQ0RkMm1iSjFtc3N1YXdZd2ZOQm9makRWdnl3cVlQNzJkTnp4ZlFuYU1wQVcxUHRzMFBVbVNveFJWWjd2Y04tLQ?oc=5",
+   "title": "IT服务概念强势拉升，国家数据局提出推动数据产权制度在人工智能用数领域运用丨异动情报",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdk41N1VURGE1elVmeEVZN2FEUVJRYUlOR0E2QVNLSVoxdjNjNEpRS0ktM3lvYUxkOGhBbWpydHF4VkRMR1BuVC1pYS1pb0JiSWRCQmpsVDZNaUQ5UHRkN2RZNG9XOFgyR2x4MFRISXBNREo2UVUxQXVxSUZnclNuMm5RQlZ1VTNxQW00TURadw?oc=5",
    "summary": "",
-   "time": "2026-11-27T10:03:45+08:00",
+   "time": "2026-11-27T10:45:00+08:00",
    "date": "2026-11-27",
    "sources": [
-    "东方财富"
+    "21财经"
    ],
    "region": "国内",
    "category": "行业实践",
@@ -711,6 +807,63 @@
    "date": "2026-11-27",
    "sources": [
     "财富号"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 2.0,
+   "hot": false,
+   "tags": [],
+   "importance": 2.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "国家数据局拟完善数据规则！AI用数确权与付费机制有望明确(附股)",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1md1lmalpRd1ZTUkFmbXBBRWxraVpQdjVkQ0RkMm1iSjFtc3N1YXdZd2ZOQm9makRWdnl3cVlQNzJkTnp4ZlFuYU1wQVcxUHRzMFBVbVNveFJWWjd2Y04tLQ?oc=5",
+   "summary": "",
+   "time": "2026-11-27T10:03:45+08:00",
+   "date": "2026-11-27",
+   "sources": [
+    "东方财富"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 2.0,
+   "hot": false,
+   "tags": [],
+   "importance": 2.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "国家数据局：支持人工智能企业加大数据投入",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZX1g5VXlNWWlrdWRRS0R6b2NLaldEMy1lY1JYSUY0U09uRE5OYlE0Z2t3MHdCcWs2T1RueEtGcVg1UDRiN1Zmc21TX1k3QXRhWlNFb04ybFJfbVR5ZzdtSjNJczFrVmtFTG5GVDFxQTRQQQ?oc=5",
+   "summary": "",
+   "time": "2026-11-27T17:35:45+08:00",
+   "date": "2026-11-27",
+   "sources": [
+    "手机新浪网"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 2.0,
+   "hot": false,
+   "tags": [],
+   "importance": 2.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "国家数据局拟完善数据规则！AI用数确权与付费机制有望明确(附股)",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0WVRYbjN5QW54NFBUb1EzYjY5MEp5VHZXbEd2N3poLVdYQ3Z2VHVpaDl6VGs3WUs3REJxUVB0MG9aWUdLUkRjUWNKZ1hyWFpIRFByc1FGcjZFTEVVS2NFUWE2b29HUQ?oc=5",
+   "summary": "",
+   "time": "2026-11-27T11:26:09+08:00",
+   "date": "2026-11-27",
+   "sources": [
+    "东方财富"
    ],
    "region": "国内",
    "category": "行业实践",
@@ -1042,6 +1195,28 @@
    "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
   },
   {
+   "title": "国家数据局征求意见：人工智能企业不得侵害他人隐私、商业秘密、著作权等合法权益",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGJZZDFSRjBVYzRSSkRMRW1qN1d2U0V5TkZnRzM5UFUyZHRUTUFNV2x3ZUdDT2wwRWtTQk92TkJkc1JCN1E0VGh3WG5oMUJ5QlNYRE9KZl9udE5MMEplNF9NMk5NcV9nN0ZfUjA5LWNxUGNUd1haUy13eER4UkhCOHFQV2VWdENN?oc=5",
+   "summary": "",
+   "time": "2026-11-26T18:55:00+08:00",
+   "date": "2026-11-26",
+   "sources": [
+    "Sohu"
+   ],
+   "region": "国内",
+   "category": "立法监管",
+   "heat": 4.0,
+   "hot": false,
+   "tags": [
+    "征求意见",
+    "隐私"
+   ],
+   "importance": 7.0,
+   "kw_score": 2.0,
+   "weight": 2.0,
+   "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
+  },
+  {
    "title": "珠海国际仲裁院知识产权仲裁规则发布",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SekV0Mm5maXBjVUNISllLd3pDVktaQTl5QngyZHN0dGM2NTl3TVl5SWpFMUp0Q05hcEtNbVFUNTlpcGJXd1U0U3Vpek5DVm1ON2F2ZjJVNFZPcmZTczdUTVRhdEtvWEN3ZkxjY0ZaRHRlRXA2M0ow?oc=5",
    "summary": "",
@@ -1127,27 +1302,6 @@
    "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
   },
   {
-   "title": "Privacy Act reforms: understanding the fair and reasonable test",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQODhrU0ZjRGYyUWszcWlUaUU5eGxTYVpuSGV3RkNQNDlIYkVESGxNb3RFaFJ4RHNKWGZIUHd4N3hvaS1zWkQyVHIybDhaM2VtdWIzWEkzUjc3STNURGVhT3IwdjBSNm9tTDBtLV9sWFNjMW5VZWhIYm1RcGdmYjVndkhpWjVScnR6VzBNWmt4ODFZbEl3TFFvVkhvU0JsZFdWcVNPeUloRzU?oc=5",
-   "summary": "",
-   "time": "2026-11-26T13:50:23+08:00",
-   "date": "2026-11-26",
-   "sources": [
-    "Lander & Rogers"
-   ],
-   "region": "国际",
-   "category": "立法监管",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [
-    "privacy"
-   ],
-   "importance": 7.0,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
-  },
-  {
    "title": "《网络安全技术 关键信息基础设施密码应用要求》国家标准公开征求意见",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmNHE4bFBqWGpVemwwazByaTUxMXNoaUl2RjdHcHRWak5ab0gwREVZWjh4ZHlYOEtZX1ZZTnM3OFBUUklQc25FcWMtZm9heGdJT1JOdXVNdTdzMVBjUXE0czhjLVRJN0N1QTVfUnNLbmJkZw?oc=5",
    "summary": "",
@@ -1191,34 +1345,13 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "国家数据局就完善数据规则征求意见 支持采集生成数据用于AI训练",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XeEtNNXB5NlhfeHhheEZtV1I5R1doWS1BeFNSdmxnLURPeHEzcGpCZ2s4TnRlMTdta0RjSDZQUC1PWGVsV0h0U0xLajJpbUdWYmtPcWdORU00dElwaU4tZzZB?oc=5",
+   "title": "国家数据局征求意见：推动数据产权制度在人工智能用数领域运用",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45WjZKd29rYnNNLW9ldkI2WkFlQmRKRENhenRrU215WWtPX2NqX1UxMG5pYUM3N1dVTGV0dUpOUDloQ1A1cVliSG1lUTVfYU1MT0Z0aDlDOFBjZzJrR0JmYW1teEFITWhmd3ZIU1hHNXo2cTk3ZlBNWg?oc=5",
    "summary": "",
-   "time": "2026-11-26T20:06:07+08:00",
+   "time": "2026-11-26T21:30:00+08:00",
    "date": "2026-11-26",
    "sources": [
-    "观点网"
-   ],
-   "region": "国内",
-   "category": "立法监管",
-   "heat": 3.0,
-   "hot": false,
-   "tags": [
-    "征求意见"
-   ],
-   "importance": 6.0,
-   "kw_score": 1.0,
-   "weight": 2.0,
-   "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
-  },
-  {
-   "title": "国家数据局征求意见：建立人工智能企业输出的风险防控机制",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wWjV1Tm9rRklTdzZONnpRbEVTdFYyVWI3X05RRzhnQVVMcmYwNFNXYjFDRUFOUmtUY2RxTVdJS3R4WEU3ZjNQMmNyTXowQ253dDJlU3J2WnNtWVBrMGl3Zg?oc=5",
-   "summary": "",
-   "time": "2026-11-26T18:59:00+08:00",
-   "date": "2026-11-26",
-   "sources": [
-    "证券之星"
+    "新浪财经_金融信息服务商"
    ],
    "region": "国内",
    "category": "立法监管",
@@ -1254,13 +1387,34 @@
    "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
   },
   {
-   "title": "国家数据局征求意见：推动数据产权制度在人工智能用数领域运用",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45WjZKd29rYnNNLW9ldkI2WkFlQmRKRENhenRrU215WWtPX2NqX1UxMG5pYUM3N1dVTGV0dUpOUDloQ1A1cVliSG1lUTVfYU1MT0Z0aDlDOFBjZzJrR0JmYW1teEFITWhmd3ZIU1hHNXo2cTk3ZlBNWg?oc=5",
+   "title": "国家数据局就完善数据规则征求意见 支持采集生成数据用于AI训练",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XeEtNNXB5NlhfeHhheEZtV1I5R1doWS1BeFNSdmxnLURPeHEzcGpCZ2s4TnRlMTdta0RjSDZQUC1PWGVsV0h0U0xLajJpbUdWYmtPcWdORU00dElwaU4tZzZB?oc=5",
    "summary": "",
-   "time": "2026-11-26T21:30:00+08:00",
+   "time": "2026-11-26T20:06:07+08:00",
    "date": "2026-11-26",
    "sources": [
-    "新浪财经_金融信息服务商"
+    "观点网"
+   ],
+   "region": "国内",
+   "category": "立法监管",
+   "heat": 3.0,
+   "hot": false,
+   "tags": [
+    "征求意见"
+   ],
+   "importance": 6.0,
+   "kw_score": 1.0,
+   "weight": 2.0,
+   "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
+  },
+  {
+   "title": "国家数据局征求意见：建立人工智能企业输出的风险防控机制",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wWjV1Tm9rRklTdzZONnpRbEVTdFYyVWI3X05RRzhnQVVMcmYwNFNXYjFDRUFOUmtUY2RxTVdJS3R4WEU3ZjNQMmNyTXowQ253dDJlU3J2WnNtWVBrMGl3Zg?oc=5",
+   "summary": "",
+   "time": "2026-11-26T18:59:00+08:00",
+   "date": "2026-11-26",
+   "sources": [
+    "证券之星"
    ],
    "region": "国内",
    "category": "立法监管",
@@ -1324,6 +1478,25 @@
    "date": "2026-11-26",
    "sources": [
     "前瞻网"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 2.0,
+   "hot": false,
+   "tags": [],
+   "importance": 2.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "国家数据局：推动衍生数据有序用于人工智能训练和推理",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51UEFjb1pRTEVVYU1KSVJ0bmtVeXVPTlduclJUSlFiUXV4Y0R6QWxBNzhvRk9aeW1xd0pReDhhRVlYSHcyRFRwNVZrdw?oc=5",
+   "summary": "",
+   "time": "2026-11-26T18:39:24+08:00",
+   "date": "2026-11-26",
+   "sources": [
+    "新浪网"
    ],
    "region": "国内",
    "category": "行业实践",
@@ -1400,25 +1573,6 @@
    "date": "2026-11-26",
    "sources": [
     "哈尔滨工业大学"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 2.0,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "国家数据局：推动衍生数据有序用于人工智能训练和推理",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51UEFjb1pRTEVVYU1KSVJ0bmtVeXVPTlduclJUSlFiUXV4Y0R6QWxBNzhvRk9aeW1xd0pReDhhRVlYSHcyRFRwNVZrdw?oc=5",
-   "summary": "",
-   "time": "2026-11-26T18:39:24+08:00",
-   "date": "2026-11-26",
-   "sources": [
-    "新浪网"
    ],
    "region": "国内",
    "category": "行业实践",
@@ -1809,6 +1963,27 @@
    "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
   },
   {
+   "title": "Privacy Act reforms: understanding the fair and reasonable test",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQODhrU0ZjRGYyUWszcWlUaUU5eGxTYVpuSGV3RkNQNDlIYkVESGxNb3RFaFJ4RHNKWGZIUHd4N3hvaS1zWkQyVHIybDhaM2VtdWIzWEkzUjc3STNURGVhT3IwdjBSNm9tTDBtLV9sWFNjMW5VZWhIYm1RcGdmYjVndkhpWjVScnR6VzBNWmt4ODFZbEl3TFFvVkhvU0JsZFdWcVNPeUloRzU?oc=5",
+   "summary": "",
+   "time": "2026-11-25T21:00:00+08:00",
+   "date": "2026-11-25",
+   "sources": [
+    "Lander & Rogers"
+   ],
+   "region": "国际",
+   "category": "立法监管",
+   "heat": 4.0,
+   "hot": false,
+   "tags": [
+    "privacy"
+   ],
+   "importance": 7.0,
+   "kw_score": 2.0,
+   "weight": 2.0,
+   "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
+  },
+  {
    "title": "Big tech, law enforcement make final pitches as Senate considers data access bill’s future",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZkpmSGVTWWtaU0tib09JalBtblZuTVk4TkdEOG1WNkRCQk9wWWtDMUtmeHByZjd4LVpNZHg1Sk9rT2tZZjF0SE1wTHNhX245bHV2aktHX0tIZVl4Yl9odjN6QTl4U1Z5QjNRWG45Z2xSMTRFU1A3LWthSkp4UG1UejNOWHgzcmNGRlN2dnZ5bkJra1RhTGVBT3BpSGNBVXFScDRweU91bEZ0UW5XbTBtUEo4MFExOFg1eXZKYmx4MkxSX19OUHpUMDQ4RFp5eUREckE?oc=5",
    "summary": "",
@@ -2022,7 +2197,7 @@
    "region": "国际",
    "category": "行业实践",
    "heat": 9.0,
-   "hot": true,
+   "hot": false,
    "tags": [
     "data protection",
     "regulation",
@@ -2032,6 +2207,29 @@
    "kw_score": 7.0,
    "weight": 2.0,
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "Estonia's GDPR Enforcement: Fines and Appeals",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWwtZWdLQkZqRERuaUVIci1XbXFvMUVfUHNza1Nmc1FZR0dRVmVOLTBhcVQybTJKRUN2Y2plQXNCZDRzVE5xSXdDR2MySU91dEtGbDlIdkVFMHB1ZVZKSnVLelFVTS1uUDJMTndEcjhIVUNVUFJ4WllDY1J1cUpQZHE3NGtNQW1ZU3RwaGRlZ0V2bFRrMDU2M2dR?oc=5",
+   "summary": "Estonia's GDPR Enforcement: Fines and Appeals Global Advisory Experts",
+   "time": "2026-11-24T13:08:37+08:00",
+   "date": "2026-11-24",
+   "sources": [
+    "Global Advisory Experts"
+   ],
+   "region": "国际",
+   "category": "执法处罚",
+   "heat": 9.0,
+   "hot": false,
+   "tags": [
+    "enforcement",
+    "GDPR",
+    "fine"
+   ],
+   "importance": 11.5,
+   "kw_score": 7.0,
+   "weight": 2.0,
+   "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
   },
   {
    "title": "关于开展第三批 个人信息保护 合规审计人员能力评价工作的通知",
@@ -2078,29 +2276,6 @@
    "kw_score": 7.0,
    "weight": 2.0,
    "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
-  },
-  {
-   "title": "Estonia's GDPR Enforcement: Fines and Appeals",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWwtZWdLQkZqRERuaUVIci1XbXFvMUVfUHNza1Nmc1FZR0dRVmVOLTBhcVQybTJKRUN2Y2plQXNCZDRzVE5xSXdDR2MySU91dEtGbDlIdkVFMHB1ZVZKSnVLelFVTS1uUDJMTndEcjhIVUNVUFJ4WllDY1J1cUpQZHE3NGtNQW1ZU3RwaGRlZ0V2bFRrMDU2M2dR?oc=5",
-   "summary": "Estonia's GDPR Enforcement: Fines and Appeals Global Advisory Experts",
-   "time": "2026-11-24T13:08:37+08:00",
-   "date": "2026-11-24",
-   "sources": [
-    "Global Advisory Experts"
-   ],
-   "region": "国际",
-   "category": "执法处罚",
-   "heat": 9.0,
-   "hot": false,
-   "tags": [
-    "enforcement",
-    "GDPR",
-    "fine"
-   ],
-   "importance": 11.5,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
   },
   {
    "title": "$260,000 Sirva Relocation data breach class action settlement",
@@ -2384,28 +2559,6 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "四川拟立法禁止大数据杀熟 条例草案首次提请审议",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNDVZUlVIUVk3aUtpanVJWFhMZlRqX3hYZTVoeEl0WnV1OGVzUFpJQVpDWkZGZzdNdXBrU2tOSGxhdTNlaVBoMzBrUW1BMkd4dFJVWTdsUWkyNXNBMUN5QUJOOUFMSUlIRnI5VVJBRW1OU2RyQnllOW0wUFVVOTVkNHhqTkhSUEtL?oc=5",
-   "summary": "",
-   "time": "2026-11-24T12:00:22+08:00",
-   "date": "2026-11-24",
-   "sources": [
-    "Sohu"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [
-    "条例",
-    "立法"
-   ],
-   "importance": 4.0,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
    "title": "Big tech, law enforcement make final pitches as Senate considers data access bill's future",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSl9rRV9pUmN6NTZTREhsdVp0ZGl5dzRnMjJTOHNCMUpHTVRUVjhxOTBqMmVoVHMzOTU0QlgzYi1zSktwZDgxTk04NXNSVHBMOWhZQTJ2d1BSQS1VQ1ZlUVlyTW9BYVlvdW9VUHJ1bGowcF9jNFlOZEhudGRURFlUeGRpTXgtczdh?oc=5",
    "summary": "",
@@ -2532,6 +2685,28 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
+   "title": "四川拟立法禁止大数据杀熟 条例草案首次提请审议",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNDVZUlVIUVk3aUtpanVJWFhMZlRqX3hYZTVoeEl0WnV1OGVzUFpJQVpDWkZGZzdNdXBrU2tOSGxhdTNlaVBoMzBrUW1BMkd4dFJVWTdsUWkyNXNBMUN5QUJOOUFMSUlIRnI5VVJBRW1OU2RyQnllOW0wUFVVOTVkNHhqTkhSUEtL?oc=5",
+   "summary": "",
+   "time": "2026-11-24T12:00:22+08:00",
+   "date": "2026-11-24",
+   "sources": [
+    "Sohu"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 4.0,
+   "hot": false,
+   "tags": [
+    "条例",
+    "立法"
+   ],
+   "importance": 4.0,
+   "kw_score": 2.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
    "title": "荷兰隐私监管机构呼吁消费者不要购买“偷拍眼镜”",
    "url": "https://www.cnbeta.com.tw/articles/tech/1587708.htm",
    "summary": "荷兰数据保护局近日发出建议，呼吁消费者不要购买具备人工智能功能的摄像眼镜。该机构警告称，这类可联网、可长时间开启的设备不仅会侵犯周围路人的隐私，还可能给佩戴者自身带来安全风险。 阅读全文",
@@ -2614,143 +2789,6 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "APEC 个人信息保护 合规观察・系列 2|新加坡个保执法加码,企业如何应对?",
-   "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1795471709&ver=7107&signature=JWu8BBv2S1M-cuqNe4IfPi*Th4-Kx1BLDOfyG2wJBX-J2YvwX6Rcg-BB9giBEREZPxEW8WxZdwr94SBri3KbAOkro1PgiY4hDvXvAwF-XIf8*hVRGvxBjJzQW33sxKpw&new=1",
-   "summary": "APEC 个人信息保护 合规观察2026年APEC进入“中国时间”,数字贸易与数据跨境流动成为核心议题.但各经济体 个人信息保护 法规...",
-   "time": "2026-11-23T15:34:58+08:00",
-   "date": "2026-11-23",
-   "sources": [
-    "微信公众号"
-   ],
-   "region": "国内",
-   "category": "执法处罚",
-   "heat": 11.0,
-   "hot": true,
-   "tags": [
-    "个人信息",
-    "数据跨境",
-    "执法"
-   ],
-   "importance": 13.5,
-   "kw_score": 9.0,
-   "weight": 2.0,
-   "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
-  },
-  {
-   "title": "12月|CCRC-PIPCA 个人信息保护 合规审计师",
-   "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1795428803&ver=7106&signature=Wex5AHVJ0e6VU-24MfCVjeyb8ZLAeT4I*SJMBE7UplFzgt7PFX3xpI9TMnCOw5h3lyRvKwh4oshja3Tc-Bw5udy9wg4GBT5h2gaPZ-t--2DjCtPtLq*tFo7Pkw2luwxp&new=1",
-   "summary": "须配齐 个人信息保护 专业能力.联系电话:15316189587联系人:王老师报名邮箱:katherine0102@126.com合规社录播课联系电话...",
-   "time": "2026-11-23T14:13:14+08:00",
-   "date": "2026-11-23",
-   "sources": [
-    "微信公众号"
-   ],
-   "region": "国内",
-   "category": "个人信息保护",
-   "heat": 9.0,
-   "hot": false,
-   "tags": [
-    "合规审计",
-    "个人信息",
-    "合规"
-   ],
-   "importance": 9.0,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
-  },
-  {
-   "title": "PIPCA 个人信息保护 合规审计师,今年最后一期班!",
-   "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1795428803&ver=7106&signature=8kWT0atPa6YSfuY1070aBYG4hn0AcVyBmR97EXSna7oJbKbdpd7snIJrbW5YMGKJLmM0a-aY08heUSyCL6WpmVy-OmD0Tc4KHMJmpl-nlIdzjIYzBcky0MBWeuIh4t8L&new=1",
-   "summary": "PIPCA 个人信息保护 合规审计师,今年最后一期班!PIPCA:12月19-20、26-27日课程聚焦合规审计全流程实操,补齐审计闭环能力....",
-   "time": "2026-11-23T09:42:30+08:00",
-   "date": "2026-11-23",
-   "sources": [
-    "微信公众号"
-   ],
-   "region": "国内",
-   "category": "个人信息保护",
-   "heat": 9.0,
-   "hot": false,
-   "tags": [
-    "合规审计",
-    "个人信息",
-    "合规"
-   ],
-   "importance": 9.0,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
-  },
-  {
-   "title": "CCRC-PIPCA 个人信息保护 合格审计师 | 专业审计 合规先行",
-   "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1795471709&ver=7107&signature=yyTBWt0trp-BDNVDHQvsPeutpa6aHRy5doHCu*MeUQHPhTsVdQ13h66xT19sZcdoY8nwRpELH*02u4SadWtTe-oT8*69EnWYr9bEWhSDUGe8jNKnrx8xBjHU0REmOQES&new=1",
-   "summary": "PIPCA 个人信息保护 合规审计师,今年最后一期班!PIPCA:12月19日-20日、26日-27日本课程聚焦合规审计全流程实操,补齐审计闭...",
-   "time": "2026-11-23T17:06:04+08:00",
-   "date": "2026-11-23",
-   "sources": [
-    "微信公众号"
-   ],
-   "region": "国内",
-   "category": "个人信息保护",
-   "heat": 9.0,
-   "hot": false,
-   "tags": [
-    "合规审计",
-    "个人信息",
-    "合规"
-   ],
-   "importance": 9.0,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
-  },
-  {
-   "title": "12月|CCRC-PIPCA 个人信息保护 合规审计师",
-   "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1795471709&ver=7107&signature=C1blNFY7rhcSpe0So9F4b1fgnC691Oggt1Ao7tHGxGskjGmAz3kFqy8lEBZg9g-PZJtgVhM-1hSzs4UJN3JnajEJWWv2pRKwyzTO5zjQvVxtxbM1QxiRvhIDZSTI6kMU&new=1",
-   "summary": "须配齐 个人信息保护 专业能力.联系电话:15316189587联系人:王老师报名邮箱:katherine0102@126.com合规社录播课联系电话...",
-   "time": "2026-11-23T14:13:14+08:00",
-   "date": "2026-11-23",
-   "sources": [
-    "微信公众号"
-   ],
-   "region": "国内",
-   "category": "个人信息保护",
-   "heat": 9.0,
-   "hot": false,
-   "tags": [
-    "合规审计",
-    "个人信息",
-    "合规"
-   ],
-   "importance": 9.0,
-   "kw_score": 7.0,
-   "weight": 2.0,
-   "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
-  },
-  {
-   "title": "China Cross-Border Data Transfer in 2026: a Compliance Checklist for Platforms",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVlF3RVhnSUt1SDJFSGlXV3dHR1YzRkI0YXljX3lKRHZnWGd0RkhGM1hBUUdiNU41V0R0SFo5RHlOSWJyVk1xY0Y2OUtoY25BNzR3cHhXWHk0OTByd3kteXR0bXZEOWFKV2dlQnFuR1AwYkZKVFhqcE1LLUVLUGhGekdsNkU2VmtZeW12eXJISFR3ak4tVVB5Nmp0d0R6UQ?oc=5",
-   "summary": "",
-   "time": "2026-11-23T14:37:45+08:00",
-   "date": "2026-11-23",
-   "sources": [
-    "Global Advisory Experts"
-   ],
-   "region": "国际",
-   "category": "跨境数据",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "cross-border data",
-    "data transfer"
-   ],
-   "importance": 11.0,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "涉及数据跨境流动规则，可能影响出境安全评估、标准合同备案等合规路径，建议出海/跨国业务团队关注。"
-  },
-  {
    "title": "从百万娱乐官网看AI模型训练数据合规危机：企业部署与开源信任面临重构",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lYmUyOXVTRHVsLUZBemctY3d4VDcxY2Z1SjJYUllVWTZ0YW5EQ1hKemtrOVRTdnh6YWcxaGFxZk1ZS0JLOTZJN2tQcHJMSHdHb2pRd1BzSXAwMTFZNDBCVzkwZ2NlZ19GUGY1MnRTRzVycDQ?oc=5",
    "summary": "",
@@ -2769,110 +2807,6 @@
    ],
    "importance": 7.0,
    "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "“数盾—2026”江苏省数据安全产学研用对接沙龙（第三期）在无锡举办",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ydmlRS3NvRnVMWG5RdGhRSUNXaFF2VDU2bU8tMUxHZi1RdDdTNlZJMTRjSDFQck5XcVl1R2FFOGtKZDl3bkV4TVJlYk0wVWl3dkxvcDlOR2pISndZX3NYOEpLbnA1X243?oc=5",
-   "summary": "",
-   "time": "2026-11-23T14:28:00+08:00",
-   "date": "2026-11-23",
-   "sources": [
-    "江苏网信办"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "数据安全",
-    "网信办"
-   ],
-   "importance": 6.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "19家！西政拓展国际仲裁合作“朋友圈”",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uTkdhV2ZycXVWcnRucmhBX2JwaXRUbEVCc2o2WHMxTlIxNXMzSmdDbGlvRG01bm1FNE05OVNWUU1zdlJub1ViM2d1V3labzNJOHFkb0hjM3R3NkZYLUZ3dnE3Z082a25EY3c?oc=5",
-   "summary": "",
-   "time": "2026-11-23T12:11:00+08:00",
-   "date": "2026-11-23",
-   "sources": [
-    "人民网"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [
-    "仲裁"
-   ],
-   "importance": 6.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "19家！西政拓展国际仲裁合作“朋友圈”",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1BEallNb2tqVnF0bTRNbHRpWUlVYXJWZU9ueXF1bW56c0VhTTRXTVdUVGJORlBJOXo0a3VFRVVqblhIWDVMWnVzZ04yT2JUQkdCX0xIZGJPc3R0ZGp1YnB3eE42U0JlT1FfNlV3Uy1WbFdnZkY3SW1OS21vUWFYZWxqdXdVQjJMdlJHVA?oc=5",
-   "summary": "",
-   "time": "2026-11-23T12:11:09+08:00",
-   "date": "2026-11-23",
-   "sources": [
-    "Sohu"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [
-    "仲裁"
-   ],
-   "importance": 6.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-   "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
-   "summary": "The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and…",
-   "time": "2026-11-23T16:24:15+08:00",
-   "date": "2026-11-23",
-   "sources": [
-    "The Hacker News"
-   ],
-   "region": "国际",
-   "category": "行业实践",
-   "heat": 2.5,
-   "hot": false,
-   "tags": [
-    "sanction"
-   ],
-   "importance": 2.5,
-   "kw_score": 1.0,
-   "weight": 1.5,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "国家数据局、教育部宣布：成立新的委员会",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRNlR5X01YOE5vWFo2RHBkMGVOWGFPTU9Ubkc3QnhvcHE4OU5WRmZua3NsaHJHWlprX3hnUzU5aTFSQk5fWmJ5SktpSWlQZG5xUnBhdG1B?oc=5",
-   "summary": "",
-   "time": "2026-11-23T10:43:08+08:00",
-   "date": "2026-11-23",
-   "sources": [
-    "QQ News"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 2.0,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
    "weight": 2.0,
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   }
@@ -3276,6 +3210,30 @@
     "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
    },
    {
+    "title": "Privacy win: Norwegian Authority fines Microsoft’s Xandr € 8.5 Million",
+    "url": "https://noyb.eu/en/privacy-win-norwegian-authority-fines-microsofts-xandr-eur-85-million",
+    "summary": "Online & Mobile tracking In 2020, noyb (in cooperation with the Norwegian Consumer Council) has filed a complaint against the online advertising company Xandr (now part of Micros…",
+    "time": "2026-10-12T15:00:00+08:00",
+    "date": "2026-10-12",
+    "sources": [
+     "noyb 欧洲数字权利中心",
+     "noyb.eu"
+    ],
+    "region": "国际",
+    "category": "执法处罚",
+    "heat": 16.5,
+    "hot": false,
+    "tags": [
+     "data protection",
+     "privacy",
+     "consent"
+    ],
+    "importance": 19.0,
+    "kw_score": 12.0,
+    "weight": 2.5,
+    "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
+   },
+   {
     "title": "湖南省网信办发布一批医疗健康领域 个人信息保护 专项行动执法案例",
     "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1793393994&ver=7058&signature=YDIGogpsM*uKlUILS6OiWkgyIv*Q8F5M3LRyxBRsb0CB0rBcaDRTkqwRVca65jMLwrg5s*LbirhP7V*ZD1wY7k-IzNICyavTRZzoTA-wyv75jg5cgGjL125Td9C0w5e7&new=1",
     "summary": "为提升医疗机构和相关技术单位的 个人信息保护 合规意识,进一步压实主体责任,发挥案件的教育警示作用,湖南省网信办现向社会公...",
@@ -3438,29 +3396,6 @@
     "importance": 17.5,
     "kw_score": 12.0,
     "weight": 3.0,
-    "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
-   },
-   {
-    "title": "Privacy win: Norwegian Authority fines Microsoft’s Xandr € 8.5 Million",
-    "url": "https://noyb.eu/en/privacy-win-norwegian-authority-fines-microsofts-xandr-eu-85-million",
-    "summary": "Online & Mobile tracking In 2020, noyb (in cooperation with the Norwegian Consumer Council) has filed a complaint against the online advertising company Xandr (now part of Micros…",
-    "time": "2026-10-12T13:15:00+08:00",
-    "date": "2026-10-12",
-    "sources": [
-     "noyb 欧洲数字权利中心"
-    ],
-    "region": "国际",
-    "category": "执法处罚",
-    "heat": 14.5,
-    "hot": false,
-    "tags": [
-     "data protection",
-     "consent",
-     "privacy"
-    ],
-    "importance": 17.0,
-    "kw_score": 12.0,
-    "weight": 2.5,
     "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
    },
    {
