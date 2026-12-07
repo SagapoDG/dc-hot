@@ -1,24 +1,26 @@
 {
- "generated_at": "2026-12-07T06:25:35.756450+08:00",
- "count": 113,
+ "generated_at": "2026-12-07T11:41:37.808807+08:00",
+ "count": 110,
  "highlight_count": 30,
  "errors": [
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168"
+  "36氪: not well-formed (invalid token): line 10, column 168",
+  "cnBeta: The read operation timed out",
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
   {
    "title": "全国首个数据出境安全合规地方标准在津实施",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSzlrR05RZXFyR1pkMHNlZkZkNERob2FnYkxKM2NsNU5Ha2RqUmpnM2dQV0tjbXhDYkF1SmdpTFJGb1k4UnFIdUJLNW82dTNyU3hZRFdnZ1hhTHNTQ292Zm43czRNbW9OOEU0ZlpTa0JIcGlUcXZ4ZUZpbHRkQVo5Zk9n?oc=5",
    "summary": "",
-   "time": "2026-12-07T05:01:14+08:00",
+   "time": "2026-12-07T06:24:42+08:00",
    "date": "2026-12-07",
    "sources": [
     "天津日报"
    ],
    "region": "国内",
    "category": "跨境数据",
-   "heat": 10.9,
+   "heat": 10.7,
    "hot": true,
    "tags": [
     "数据出境",
@@ -40,7 +42,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 10.6,
+   "heat": 10.3,
    "hot": true,
    "tags": [
     "数据合规",
@@ -62,7 +64,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 10.3,
+   "heat": 10.0,
    "hot": true,
    "tags": [
     "数据合规",
@@ -84,7 +86,7 @@
    ],
    "region": "国际",
    "category": "安全事件",
-   "heat": 6.9,
+   "heat": 6.6,
    "hot": false,
    "tags": [
     "investigation",
@@ -108,7 +110,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 13.6,
+   "heat": 13.3,
    "hot": true,
    "tags": [
     "class action",
@@ -131,8 +133,8 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.1,
-   "hot": true,
+   "heat": 8.8,
+   "hot": false,
    "tags": [
     "class action",
     "data breach",
@@ -154,7 +156,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.1,
+   "heat": 8.8,
    "hot": false,
    "tags": [
     "class action",
@@ -177,7 +179,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.4,
+   "heat": 7.1,
    "hot": false,
    "tags": [
     "class action",
@@ -199,7 +201,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.3,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "data breach",
@@ -221,7 +223,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.2,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "class action",
@@ -243,11 +245,11 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 7.2,
+   "heat": 6.9,
    "hot": false,
    "tags": [
-    "enforcement",
-    "arbitration"
+    "arbitration",
+    "enforcement"
    ],
    "importance": 8.5,
    "kw_score": 4.0,
@@ -265,7 +267,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.5,
+   "heat": 5.2,
    "hot": false,
    "tags": [
     "lawsuit"
@@ -286,7 +288,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.4,
+   "heat": 5.1,
    "hot": false,
    "tags": [
     "lawsuit"
@@ -307,7 +309,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.3,
+   "heat": 5.0,
    "hot": false,
    "tags": [
     "data breach"
@@ -328,7 +330,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.2,
+   "heat": 4.9,
    "hot": false,
    "tags": [
     "data breach"
@@ -349,7 +351,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 3.2,
+   "heat": 2.9,
    "hot": false,
    "tags": [],
    "importance": 4.5,
@@ -392,7 +394,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.9,
+   "heat": 8.6,
    "hot": false,
    "tags": [
     "class action",
@@ -438,11 +440,11 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 7.5,
+   "heat": 7.2,
    "hot": false,
    "tags": [
-    "GDPR",
-    "fine"
+    "fine",
+    "GDPR"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
@@ -529,7 +531,7 @@
    ],
    "region": "国际",
    "category": "个人信息保护",
-   "heat": 7.0,
+   "heat": 6.7,
    "hot": false,
    "tags": [
     "data protection",
@@ -551,7 +553,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.9,
+   "heat": 6.6,
    "hot": false,
    "tags": [
     "data breach",
@@ -573,7 +575,7 @@
    ],
    "region": "国际",
    "category": "跨境数据",
-   "heat": 6.8,
+   "heat": 6.5,
    "hot": false,
    "tags": [
     "enforcement",
@@ -629,28 +631,6 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "刘茂通获聘中亚国际仲裁法院仲裁员",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcl9kQjNfcWhHQ3VVd1lrZmt4WkNrZ0IzWGJ1OFRZQnU4bTFiMXFsUDB6WkpkSXVJRDJtVkpJQ3V4NlV2aFFUX1VHVGo4R1pRRnZaMXN6NGplaDU5eXMzVzNUQzJMdEExUHVlSnZjcXNsYTI3cndiVVI3aV9nR2dVWVYyVUw2OGpUWkZr?oc=5",
-   "summary": "",
-   "time": "2026-12-04T18:18:30+08:00",
-   "date": "2026-12-04",
-   "sources": [
-    "新浪财经"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 5.7,
-   "hot": false,
-   "tags": [
-    "法院",
-    "仲裁"
-   ],
-   "importance": 7.5,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
    "title": "International arbitration under unilateral sanctions",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXbGRQcjFERXU2MGNuWTY5dGpGNVgwZ0F4djdLamctZk04YWRwMml2S3NSYjhUOVBaTXNiaEtDZERyZXMwRXVUeEk0VXg1Rkhhek5oYTI5aWhveEgxQy1JSzlPY21MTVluUC0yV1h3X3JNUGZkeGh4Vldn?oc=5",
    "summary": "",
@@ -661,7 +641,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.7,
+   "heat": 5.4,
    "hot": false,
    "tags": [
     "arbitration",
@@ -683,7 +663,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 5.7,
+   "heat": 5.4,
    "hot": false,
    "tags": [
     "网信办"
@@ -704,11 +684,33 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 5.7,
+   "heat": 5.4,
    "hot": false,
    "tags": [
     "仲裁",
     "法院"
+   ],
+   "importance": 7.5,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "刘茂通获聘中亚国际仲裁法院仲裁员",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcl9kQjNfcWhHQ3VVd1lrZmt4WkNrZ0IzWGJ1OFRZQnU4bTFiMXFsUDB6WkpkSXVJRDJtVkpJQ3V4NlV2aFFUX1VHVGo4R1pRRnZaMXN6NGplaDU5eXMzVzNUQzJMdEExUHVlSnZjcXNsYTI3cndiVVI3aV9nR2dVWVYyVUw2OGpUWkZr?oc=5",
+   "summary": "",
+   "time": "2026-12-04T18:18:30+08:00",
+   "date": "2026-12-04",
+   "sources": [
+    "新浪财经"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 5.4,
+   "hot": false,
+   "tags": [
+    "法院",
+    "仲裁"
    ],
    "importance": 7.5,
    "kw_score": 3.0,
@@ -726,7 +728,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 5.4,
+   "heat": 5.1,
    "hot": false,
    "tags": [
     "法院",
@@ -748,7 +750,7 @@
    ],
    "region": "国内",
    "category": "个人信息保护",
-   "heat": 5.1,
+   "heat": 4.8,
    "hot": false,
    "tags": [
     "隐私保护",
@@ -770,7 +772,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 4.6,
+   "heat": 4.3,
    "hot": false,
    "tags": [
     "仲裁"
@@ -791,7 +793,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 4.5,
+   "heat": 4.2,
    "hot": false,
    "tags": [
     "仲裁"
@@ -812,7 +814,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 3.6,
+   "heat": 3.3,
    "hot": false,
    "tags": [
     "条例"
@@ -836,9 +838,9 @@
    "heat": 10.0,
    "hot": true,
    "tags": [
-    "GDPR",
     "EDPB",
-    "fine"
+    "fine",
+    "GDPR"
    ],
    "importance": 12.5,
    "kw_score": 8.0,
@@ -857,7 +859,7 @@
    "region": "国际",
    "category": "执法处罚",
    "heat": 9.0,
-   "hot": false,
+   "hot": true,
    "tags": [
     "enforcement",
     "privacy",
@@ -928,8 +930,8 @@
    "heat": 7.0,
    "hot": false,
    "tags": [
-    "GDPR",
-    "fine"
+    "fine",
+    "GDPR"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
@@ -1048,28 +1050,6 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "深圳出台全国首部聚焦公共数据开放的地方立法以开放创新合作释放公共数据价值",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MQ2NtcW9tM0FCQ0xIOXhfZGV2MDRGTDRQYk5neVNMaVY5VWpXWmhIdnB1SGRWVzBwbkFUOWc4bEJtZ0JwSHhXYVU1UnpTMDJBdUFjN041clVvQmM5MEtEZDktdmEwNktqSHQySzBtUDNKcHpSczFj?oc=5",
-   "summary": "全国首部聚焦公共数据开放的地方立法在深圳出台 新浪财经_金融信息服务商",
-   "time": "2026-12-03T17:24:00+08:00",
-   "date": "2026-12-03",
-   "sources": [
-    "深圳政府在线",
-    "新浪财经_金融信息服务商"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "立法"
-   ],
-   "importance": 8.0,
-   "kw_score": 1.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
    "title": "深圳出台全国首部聚焦公共数据开放的地方立法 2027年7月起施行",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OQ0dBY29aRnlSUUlBR0llTDV1RTNvMVdaMkpoRU52ckhQRkYxRDRrNjU0ZkRBY05rb0doYnd2VEhXSEd0YnZfWFQ3N0FKV0ViZmZDU0lWOHNvRUVr?oc=5",
    "summary": "",
@@ -1154,6 +1134,27 @@
    "kw_score": 2.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "深圳出台全国首部聚焦公共数据开放的地方立法以开放创新合作释放公共数据价值",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MQ2NtcW9tM0FCQ0xIOXhfZGV2MDRGTDRQYk5neVNMaVY5VWpXWmhIdnB1SGRWVzBwbkFUOWc4bEJtZ0JwSHhXYVU1UnpTMDJBdUFjN041clVvQmM5MEtEZDktdmEwNktqSHQySzBtUDNKcHpSczFj?oc=5",
+   "summary": "",
+   "time": "2026-12-03T17:24:00+08:00",
+   "date": "2026-12-03",
+   "sources": [
+    "深圳政府在线"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 3.0,
+   "hot": false,
+   "tags": [
+    "立法"
+   ],
+   "importance": 6.0,
+   "kw_score": 1.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
    "title": "《青岛市数据条例》出台 2027年1月1日起施行",
@@ -2122,6 +2123,28 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
+   "title": "DPDP, GDPR, and HR Data Transfers in Indian GCCs: The Compliance Bridge Global Teams Need",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUjN1c01PbXRNQ0FTMXEwOHB1SEZ3TV90V0s1Nm9HOGxHVktVNG8xeDRMbEVZX0x0UHhMdU14SkRnUGhNU1o1bnQyUEl1WnNfVkd1eG9ya09XRjNoUmF5YkdxTDhJdWJIVTRyYkhGLUp3bjZwOWIzbHpkWEZrVHNsZURJSFNPQW9Dc2hJdVZKSTdJVWN4NkZQYlJDNXc3ZDdYTmUtSzc3cFJXSUV0T2xUWHF4eThHOUJpYnVWZ19lckgtTzV0LWM0?oc=5",
+   "summary": "",
+   "time": "2026-11-30T18:21:30+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "Nasscom"
+   ],
+   "region": "国际",
+   "category": "跨境数据",
+   "heat": 8.0,
+   "hot": false,
+   "tags": [
+    "data transfer",
+    "GDPR"
+   ],
+   "importance": 11.0,
+   "kw_score": 6.0,
+   "weight": 2.0,
+   "reason": "涉及数据跨境流动规则，可能影响出境安全评估、标准合同备案等合规路径，建议出海/跨国业务团队关注。"
+  },
+  {
    "title": "Caris Faces Second Class Action Lawsuit Related to Data Breach, Ransomware Attack",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUzBJLVItUkppTUpGa0duMV96TUxEbjU2a2Y2YjlBSmc1d1pYTjFoYkdCWlFlRVlnbnRpcXdnS3Q4a09MV21ITXNHdXRXWGxGMEJaYmpCcmllN000dXpOZm1VRXF0UXExUTc5SXNpcHI4U3BNeW9fdWxsRVR4LWFYQ1RhMnFSSEV2a09HQkktbmhKRWhDeHNJYjdndVFTeTZC?oc=5",
    "summary": "",
@@ -2166,28 +2189,6 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "DPDP, GDPR, and HR Data Transfers in Indian GCCs: The Compliance Bridge Global Teams Need",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUjN1c01PbXRNQ0FTMXEwOHB1SEZ3TV90V0s1Nm9HOGxHVktVNG8xeDRMbEVZX0x0UHhMdU14SkRnUGhNU1o1bnQyUEl1WnNfVkd1eG9ya09XRjNoUmF5YkdxTDhJdWJIVTRyYkhGLUp3bjZwOWIzbHpkWEZrVHNsZURJSFNPQW9Dc2hJdVZKSTdJVWN4NkZQYlJDNXc3ZDdYTmUtSzc3cFJXSUV0T2xUWHF4eThHOUJpYnVWZ19lckgtTzV0LWM0?oc=5",
-   "summary": "",
-   "time": "2026-11-30T18:21:30+08:00",
-   "date": "2026-11-30",
-   "sources": [
-    "Nasscom"
-   ],
-   "region": "国际",
-   "category": "跨境数据",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "data transfer",
-    "GDPR"
-   ],
-   "importance": 11.0,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "涉及数据跨境流动规则，可能影响出境安全评估、标准合同备案等合规路径，建议出海/跨国业务团队关注。"
   },
   {
    "title": "Odido faces potential class-action lawsuit over data breach",
@@ -2259,28 +2260,6 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "深圳国际仲裁院乌鲁木齐中心揭牌",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LaHF0ckU5S2pFUUhYWnlOOXptazJwMzd3Y0xlbDhuRUFYSWdYX1FBM01TaTNrV05KY2kxUGZzc2lURm0xd0g1eG9FWWswRmlGSlZ3cUtiVzViYTFtXzRUS1ZDeEE4UVBs?oc=5",
-   "summary": "",
-   "time": "2026-11-30T21:03:33+08:00",
-   "date": "2026-11-30",
-   "sources": [
-    "中国新闻网",
-    "Sohu"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "仲裁"
-   ],
-   "importance": 8.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
    "title": "Aflac Data Breach Lawsuit: 22.65 Million Affected",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNTA2SWtISkFnOWVXa21RYm40Tm91dkhuSFRWQ2lydXRDX3JzNlhFOEwyV0dIV3RRMFgyN2U2OTAwVUNVQXE2TTc0cVpYYzdDdFB1VDFEbjNhRC13aXFYZ2V0OEhXSzkzMkxaSG90YTQ1dWE2SzNQNlA4OE4wY2FlZ3EtRFBrOXgxWTE4R1E1aV82NXUtbWw1cGRn?oc=5",
    "summary": "",
@@ -2299,6 +2278,28 @@
    ],
    "importance": 8.5,
    "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "深圳国际仲裁院乌鲁木齐中心揭牌",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LaHF0ckU5S2pFUUhYWnlOOXptazJwMzd3Y0xlbDhuRUFYSWdYX1FBM01TaTNrV05KY2kxUGZzc2lURm0xd0g1eG9FWWswRmlGSlZ3cUtiVzViYTFtXzRUS1ZDeEE4UVBs?oc=5",
+   "summary": "",
+   "time": "2026-11-30T21:03:33+08:00",
+   "date": "2026-11-30",
+   "sources": [
+    "中国新闻网",
+    "Sohu"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "仲裁"
+   ],
+   "importance": 8.5,
+   "kw_score": 2.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
@@ -2369,46 +2370,6 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "国家数据局拟进一步完善数据规则赋能人工智能创新发展",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2V0NEcEEyaDRTdzRHbU1qYVUtS0xhNXRxMThwdHFkdldyakp2cExWaEV1UEs4cVg3b0pkZVgyVnV0aC1UdkpGRTZfWWtlU0dJUTVJ?oc=5",
-   "summary": "",
-   "time": "2026-11-30T08:58:15+08:00",
-   "date": "2026-11-30",
-   "sources": [
-    "信网",
-    "新华网广东"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [],
-   "importance": 4.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "国家数据局拟进一步完善数据规则赋能人工智能创新发展",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSRm5nUEMzRnNNMUNWendDajRXeE9La2RBaUtBZGZrRWVJZFMwdjdmd0ZqcjNkMklFcVZiVG5EZUxXT2R2bjg1SzdLVXdkZVJac1lUc3J1cGRqeHJPZnk4REFrU2JDaVEtUy03MWpMWTRRaGQ5RVNZUzFqRQ?oc=5",
-   "summary": "",
-   "time": "2026-11-30T08:58:15+08:00",
-   "date": "2026-11-30",
-   "sources": [
-    "新华网广东",
-    "信网"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [],
-   "importance": 4.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
    "title": "山东省数据条例12月1日施行 明确禁止大数据杀熟",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90S3Q0ZTA3NWVJQ0VqVW9WMG14eUI2ZzIxSHNjRTdDQUV2M1RwRUF2S3BqMHRRRWFkSWlKRDZUaGpkeW5ZOTNaTnVhMW8?oc=5",
    "summary": "",
@@ -2468,25 +2429,6 @@
    ],
    "importance": 3.0,
    "kw_score": 1.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "楼宇数据如何进入AI训练场？国家数据局十二项举措释放新信号",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95aHRKb0dBUHJENjN4VDJUT3A5NFhyYWFpX1d2QUlDNzVqYlZVU3VkTW9va2R2blI0WjRfb0U3VlpuNTBtd1NrdTROR0xqWXZuLWFtbUlTMVVLOF85ZjRNeg?oc=5",
-   "summary": "",
-   "time": "2026-11-30T09:54:05+08:00",
-   "date": "2026-11-30",
-   "sources": [
-    "千家网"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 2.0,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
    "weight": 2.0,
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   }
@@ -2881,8 +2823,8 @@
     "hot": false,
     "tags": [
      "data protection",
-     "privacy",
-     "consent"
+     "consent",
+     "privacy"
     ],
     "importance": 19.0,
     "kw_score": 12.0,
