@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T03:13:28.814220+08:00",
- "count": 77,
+ "generated_at": "2026-12-13T16:03:21.850297+08:00",
+ "count": 76,
  "highlight_count": 30,
  "errors": [
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
@@ -18,7 +18,7 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 11.0,
+   "heat": 10.3,
    "hot": true,
    "tags": [
     "data protection",
@@ -40,7 +40,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.0,
+   "heat": 10.2,
    "hot": true,
    "tags": [
     "arbitration",
@@ -63,7 +63,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.9,
+   "heat": 7.2,
    "hot": false,
    "tags": [
     "arbitration"
@@ -85,7 +85,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 12.7,
+   "heat": 12.0,
    "hot": true,
    "tags": [
     "class action",
@@ -108,7 +108,7 @@
    ],
    "region": "国内",
    "category": "个人信息保护",
-   "heat": 9.1,
+   "heat": 8.4,
    "hot": true,
    "tags": [
     "个人信息",
@@ -131,8 +131,8 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.5,
-   "hot": true,
+   "heat": 7.8,
+   "hot": false,
    "tags": [
     "data breach",
     "lawsuit"
@@ -153,7 +153,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.8,
+   "heat": 7.1,
    "hot": false,
    "tags": [
     "arbitration",
@@ -175,7 +175,7 @@
    ],
    "region": "国际",
    "category": "立法监管",
-   "heat": 7.5,
+   "heat": 6.8,
    "hot": false,
    "tags": [
     "privacy"
@@ -196,7 +196,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.4,
+   "heat": 6.7,
    "hot": false,
    "tags": [
     "arbitration"
@@ -220,7 +220,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 13.4,
+   "heat": 12.7,
    "hot": true,
    "tags": [
     "data breach",
@@ -242,7 +242,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 12.0,
+   "heat": 11.3,
    "hot": true,
    "tags": [
     "class action",
@@ -265,12 +265,12 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 11.4,
+   "heat": 10.7,
    "hot": true,
    "tags": [
-    "CCPA",
     "fine",
-    "GDPR"
+    "GDPR",
+    "CCPA"
    ],
    "importance": 12.5,
    "kw_score": 8.0,
@@ -288,7 +288,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.3,
+   "heat": 8.6,
    "hot": true,
    "tags": [
     "class action",
@@ -311,7 +311,7 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 8.2,
+   "heat": 7.5,
    "hot": false,
    "tags": [
     "data protection",
@@ -333,7 +333,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.6,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "class action",
@@ -355,7 +355,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.2,
+   "heat": 6.5,
    "hot": false,
    "tags": [
     "data breach",
@@ -377,7 +377,7 @@
    ],
    "region": "国际",
    "category": "立法监管",
-   "heat": 6.4,
+   "heat": 5.7,
    "hot": false,
    "tags": [
     "cybersecurity"
@@ -398,7 +398,7 @@
    ],
    "region": "国内",
    "category": "安全事件",
-   "heat": 5.8,
+   "heat": 5.1,
    "hot": false,
    "tags": [
     "网络安全",
@@ -420,7 +420,7 @@
    ],
    "region": "国际",
    "category": "个人信息保护",
-   "heat": 5.7,
+   "heat": 5.0,
    "hot": false,
    "tags": [
     "privacy"
@@ -441,7 +441,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 4.5,
+   "heat": 3.8,
    "hot": false,
    "tags": [
     "监管"
@@ -450,6 +450,25 @@
    "kw_score": 1.0,
    "weight": 1.5,
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "Your personal information has been stolen in a cyber-attack. Can you sue?",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUk4eVpfV2w0WFFoSzRDRGFxcWJIOTYtYmQ5bWNxODVkSmVhMTloYkZwTU92aDFTSjg2OVc3NXBGYUt3MDVMVXhweDFFckJLNjlXRVJHMG8zdFBLdUZ3ejlFQXNsbEFIOUtFczQyZnhIcGhEOE9RUHFBOXRPTmhhYXRfck12bzRTT0pROUpmVlNMbnhJYmJfNGlja3EtTjZTdDRjVzhBQTdjeFExUW1JNnpSQ3YwV0xMYy12VXRvQQ?oc=5",
+   "summary": "",
+   "time": "2026-12-11T13:46:00+08:00",
+   "date": "2026-12-11",
+   "sources": [
+    "The Guardian"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 3.2,
+   "hot": false,
+   "tags": [],
+   "importance": 4.5,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
    "title": "ICO issues guidance on automated decision-making tech amid mounting data protection concerns",
@@ -462,7 +481,7 @@
    ],
    "region": "国际",
    "category": "立法监管",
-   "heat": 8.9,
+   "heat": 8.2,
    "hot": true,
    "tags": [
     "data protection",
@@ -486,7 +505,7 @@
    "region": "国际",
    "category": "诉讼仲裁",
    "heat": 8.0,
-   "hot": false,
+   "hot": true,
    "tags": [
     "class action",
     "data breach",
@@ -508,7 +527,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 7.3,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "数据合规",
@@ -518,28 +537,6 @@
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "US Dental and Medical Care Data Breach Affects SSNs; Lawsuit Possible",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1I2UjF1UDdBaks1OV9hdURPSVVSZGROY1BNendMSXBnRU1hdnhPejRydC1jVDVvYkZ6UWZJZzlPT0t6ajNHYVQwMGdjZ3dGUlRIZkhEbkhZUG1Neml3b2JqTHNCcTBUSFhuUzNhYXlzSmx5dXlEWmlsakxUcFVUUUdCZHU1UkdiN3FpVk5Bb2liWDA?oc=5",
-   "summary": "",
-   "time": "2026-12-10T22:24:03+08:00",
-   "date": "2026-12-10",
-   "sources": [
-    "ClassAction.org"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 7.1,
-   "hot": false,
-   "tags": [
-    "data breach",
-    "lawsuit"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
    "title": "欧盟拟立法限制AI处理员工脑数据 防范职场脑力监控",
@@ -565,26 +562,26 @@
    "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
   },
   {
-   "title": "个人信息保护委员会携手一线专家，支援公共机构及中小企业应对信息泄露事件- 阿视亚经济",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vZC1oUTRNRmNYWEcxbGVodFZJcEJ6aDV4anlyenVlRjVLcWxfNHY2dTV0TjNXYlZRQl9BcEJqVFpTRXBEN2xTOHFfNDBnMEtBMXp6MmJfVGNwT2FqOXQwb0R4QkNGNVJS?oc=5",
+   "title": "US Dental and Medical Care Data Breach Affects SSNs; Lawsuit Possible",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1I2UjF1UDdBaks1OV9hdURPSVVSZGROY1BNendMSXBnRU1hdnhPejRydC1jVDVvYkZ6UWZJZzlPT0t6ajNHYVQwMGdjZ3dGUlRIZkhEbkhZUG1Neml3b2JqTHNCcTBUSFhuUzNhYXlzSmx5dXlEWmlsakxUcFVUUUdCZHU1UkdiN3FpVk5Bb2liWDA?oc=5",
    "summary": "",
-   "time": "2026-12-10T13:46:58+08:00",
+   "time": "2026-12-10T22:24:03+08:00",
    "date": "2026-12-10",
    "sources": [
-    "아시아경제"
+    "ClassAction.org"
    ],
-   "region": "国内",
-   "category": "个人信息保护",
-   "heat": 5.6,
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 6.4,
    "hot": false,
    "tags": [
-    "个人信息",
-    "泄露"
+    "data breach",
+    "lawsuit"
    ],
-   "importance": 5.0,
-   "kw_score": 3.0,
+   "importance": 8.5,
+   "kw_score": 4.0,
    "weight": 2.0,
-   "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
    "title": "Court allows suit over data sharing based on decades-old video privacy law to proceed",
@@ -597,7 +594,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.3,
+   "heat": 5.0,
    "hot": false,
    "tags": [
     "privacy",
@@ -607,6 +604,28 @@
    "kw_score": 3.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "个人信息保护委员会携手一线专家，支援公共机构及中小企业应对信息泄露事件- 阿视亚经济",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vZC1oUTRNRmNYWEcxbGVodFZJcEJ6aDV4anlyenVlRjVLcWxfNHY2dTV0TjNXYlZRQl9BcEJqVFpTRXBEN2xTOHFfNDBnMEtBMXp6MmJfVGNwT2FqOXQwb0R4QkNGNVJS?oc=5",
+   "summary": "",
+   "time": "2026-12-10T13:46:58+08:00",
+   "date": "2026-12-10",
+   "sources": [
+    "아시아경제"
+   ],
+   "region": "国内",
+   "category": "个人信息保护",
+   "heat": 5.0,
+   "hot": false,
+   "tags": [
+    "个人信息",
+    "泄露"
+   ],
+   "importance": 5.0,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
   },
   {
    "title": "NEW: Ocean State Job Lot Sued Over Data Breach",
@@ -619,10 +638,31 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 4.7,
+   "heat": 4.0,
    "hot": false,
    "tags": [
     "data breach"
+   ],
+   "importance": 6.5,
+   "kw_score": 2.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "亚洲国际体育仲裁合作在香港启动",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTW1Ha0NFLTlRWFVNc1pBZ0JtVzRKTFBRUFBOcUtVc1d1UkFJZ3ZXNThVTVB4MFVabDAwdEZ4ekprR3JybGdCUmNWWUpPX1lNWTcwcGo0ZkQ1M0t0d3g3MzR6cC1VRlBkamhCQkFnei0tQUtNYWQxU2dzUkp1VnAzTXNzYjY1TGlHdXJoWFREZw?oc=5",
+   "summary": "",
+   "time": "2026-12-10T08:23:00+08:00",
+   "date": "2026-12-10",
+   "sources": [
+    "21财经"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 4.0,
+   "hot": false,
+   "tags": [
+    "仲裁"
    ],
    "importance": 6.5,
    "kw_score": 2.0,
@@ -640,7 +680,7 @@
    ],
    "region": "国内",
    "category": "立法监管",
-   "heat": 4.5,
+   "heat": 3.7,
    "hot": false,
    "tags": [
     "网络安全",
@@ -650,27 +690,6 @@
    "kw_score": 2.0,
    "weight": 1.5,
    "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
-  },
-  {
-   "title": "亚洲国际体育仲裁合作在香港启动",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTW1Ha0NFLTlRWFVNc1pBZ0JtVzRKTFBRUFBOcUtVc1d1UkFJZ3ZXNThVTVB4MFVabDAwdEZ4ekprR3JybGdCUmNWWUpPX1lNWTcwcGo0ZkQ1M0t0d3g3MzR6cC1VRlBkamhCQkFnei0tQUtNYWQxU2dzUkp1VnAzTXNzYjY1TGlHdXJoWFREZw?oc=5",
-   "summary": "",
-   "time": "2026-12-10T08:23:00+08:00",
-   "date": "2026-12-10",
-   "sources": [
-    "21财经"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 4.3,
-   "hot": false,
-   "tags": [
-    "仲裁"
-   ],
-   "importance": 6.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
    "title": "Playback Now Available for AM Best-Hosted Webinar on Building Confidence in Insurance Data, Regulation and Consumer Protection",
@@ -704,7 +723,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 2.4,
+   "heat": 1.7,
    "hot": false,
    "tags": [],
    "importance": 1.5,
@@ -782,13 +801,13 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "Oroville Hospital Data Breach Exposes Patient SSNs; Lawsuit Possible",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ1ZuM01qNkdxa3Zfd0h5Z0lRRU44NWQtdnhXN2xIMUJsYVFLSUlyXzh6dDhwVzZSUFFILVhMa0pTSVRnTUVPTkRkSzZTaEZ6YkdrMVVfWmZYLXk4TjJkVkpCdV8yaDJ5cmxpQXBJZWpmR2p1dWhNaDdMbk9zY2xSeW12MWhQQWM?oc=5",
-   "summary": "",
-   "time": "2026-12-09T00:32:03+08:00",
+   "title": "Data breach at URMC triggers lawsuit",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHBZazFSS3l3NDlvX052TFdFcWZzU1NfeGNwMHNwQTFwZ1cxYlBaMzYweTV5ZVhWS1FuY2ZRa04yUEc0dl9IUFgtZ2lHd1FRalJLY3psdV9pa1VTT1Z0M2FnWTJXNXVTRHFYbnF0UVU5aWdDQ0puSXdNejg5QXRyeWYtanItbjRDTFV3N2FGT1NJYVFHTFBmNFJ3dm0?oc=5",
+   "summary": "Data breach at URMC triggers lawsuit NY Daily Record",
+   "time": "2026-12-09T07:09:59+08:00",
    "date": "2026-12-09",
    "sources": [
-    "ClassAction.org"
+    "NY Daily Record"
    ],
    "region": "国际",
    "category": "诉讼仲裁",
@@ -804,13 +823,13 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "Data breach at URMC triggers lawsuit",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHBZazFSS3l3NDlvX052TFdFcWZzU1NfeGNwMHNwQTFwZ1cxYlBaMzYweTV5ZVhWS1FuY2ZRa04yUEc0dl9IUFgtZ2lHd1FRalJLY3psdV9pa1VTT1Z0M2FnWTJXNXVTRHFYbnF0UVU5aWdDQ0puSXdNejg5QXRyeWYtanItbjRDTFV3N2FGT1NJYVFHTFBmNFJ3dm0?oc=5",
-   "summary": "Data breach at URMC triggers lawsuit NY Daily Record",
-   "time": "2026-12-09T07:09:59+08:00",
+   "title": "Infoblox Data Breach Exposes SSNs; Lawsuit Possible",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WS3VXX1hkWVlXMHNIeUY3aGtvd2xmdzZRbEJidzFyMmRNQ1VrVmptNVJqa2lGWWgyeEtiSnRPWWdkY2lnaTFpdjZNRkFYMkV1c1NrNG9Ydmx0VVFkRXdaX05LQW54NDJaUk1kd0xJUUE2Y2x3cXRTX3Jobw?oc=5",
+   "summary": "",
+   "time": "2026-12-09T03:22:56+08:00",
    "date": "2026-12-09",
    "sources": [
-    "NY Daily Record"
+    "ClassAction.org"
    ],
    "region": "国际",
    "category": "诉讼仲裁",
@@ -848,10 +867,10 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "Infoblox Data Breach Exposes SSNs; Lawsuit Possible",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WS3VXX1hkWVlXMHNIeUY3aGtvd2xmdzZRbEJidzFyMmRNQ1VrVmptNVJqa2lGWWgyeEtiSnRPWWdkY2lnaTFpdjZNRkFYMkV1c1NrNG9Ydmx0VVFkRXdaX05LQW54NDJaUk1kd0xJUUE2Y2x3cXRTX3Jobw?oc=5",
+   "title": "Oroville Hospital Data Breach Exposes Patient SSNs; Lawsuit Possible",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ1ZuM01qNkdxa3Zfd0h5Z0lRRU44NWQtdnhXN2xIMUJsYVFLSUlyXzh6dDhwVzZSUFFILVhMa0pTSVRnTUVPTkRkSzZTaEZ6YkdrMVVfWmZYLXk4TjJkVkpCdV8yaDJ5cmxpQXBJZWpmR2p1dWhNaDdMbk9zY2xSeW12MWhQQWM?oc=5",
    "summary": "",
-   "time": "2026-12-09T03:22:56+08:00",
+   "time": "2026-12-09T00:32:03+08:00",
    "date": "2026-12-09",
    "sources": [
     "ClassAction.org"
@@ -1274,13 +1293,13 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "高科技企业出海，如何上好国际仲裁这门“必修课”",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcE5WbmNvaGdwZ2xJWTZCNE1IQ3J5cEVrVEJCZVQtQUMyNlJvSm1DSjFRQzNVMjJpNURPUk4zSXk5UEtGa1h5UnVJVGVibDhhbS1vQk1pUG5PVUd5emFIc3pWamdGVVhmQjh4TUdjU21SWTdBS3NlcWRBMm9YdkNheUtwQldDOXhE?oc=5",
+   "title": "高科技企业出海，如何上好国际仲裁这门“必修课”｜问海",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNVZJZ0I5R1hkZEdZV0tLTklKS1dKaXFEaDV4NDFOOW42aXUyenJuV0tWRXdpSm03UHBxYnlfRDFNWmg4cFZiRWVrSXp5Y19qSGtV?oc=5",
    "summary": "",
-   "time": "2026-12-08T20:26:55+08:00",
+   "time": "2026-12-08T18:05:30+08:00",
    "date": "2026-12-08",
    "sources": [
-    "新浪财经"
+    "第一财经"
    ],
    "region": "国内",
    "category": "诉讼仲裁",
@@ -1316,13 +1335,13 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "高科技企业出海，如何上好国际仲裁这门“必修课”｜问海",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNVZJZ0I5R1hkZEdZV0tLTklKS1dKaXFEaDV4NDFOOW42aXUyenJuV0tWRXdpSm03UHBxYnlfRDFNWmg4cFZiRWVrSXp5Y19qSGtV?oc=5",
+   "title": "李宁出任亚洲国际体育仲裁中心联席主席",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kWFFUQWNXRjBacUVfN3J6RkhMN2Q1TkVSbVFKcmw4RmlVRGxBeEd3SjFRVUpwQ1dEeXhLUm9rdEo5X0JWWFFuS3plWGw5YlpKdVVF?oc=5",
    "summary": "",
-   "time": "2026-12-08T18:05:30+08:00",
+   "time": "2026-12-08T22:05:23+08:00",
    "date": "2026-12-08",
    "sources": [
-    "第一财经"
+    "dutenews.com"
    ],
    "region": "国内",
    "category": "诉讼仲裁",
@@ -1337,13 +1356,13 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "李宁出任亚洲国际体育仲裁中心联席主席",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kWFFUQWNXRjBacUVfN3J6RkhMN2Q1TkVSbVFKcmw4RmlVRGxBeEd3SjFRVUpwQ1dEeXhLUm9rdEo5X0JWWFFuS3plWGw5YlpKdVVF?oc=5",
+   "title": "高科技企业出海，如何上好国际仲裁这门“必修课”",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcE5WbmNvaGdwZ2xJWTZCNE1IQ3J5cEVrVEJCZVQtQUMyNlJvSm1DSjFRQzNVMjJpNURPUk4zSXk5UEtGa1h5UnVJVGVibDhhbS1vQk1pUG5PVUd5emFIc3pWamdGVVhmQjh4TUdjU21SWTdBS3NlcWRBMm9YdkNheUtwQldDOXhE?oc=5",
    "summary": "",
-   "time": "2026-12-08T22:05:23+08:00",
+   "time": "2026-12-08T20:26:55+08:00",
    "date": "2026-12-08",
    "sources": [
-    "dutenews.com"
+    "新浪财经"
    ],
    "region": "国内",
    "category": "诉讼仲裁",
@@ -1590,28 +1609,6 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "对接国家级交易平台！东莞律协数据合规专业人才培训班开班",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbWhjb2JjZGhBODJJcXdPSkJoYVVQNFJnVDBHY0tUWlB6ZE9PTUZDb29mM0xGNWh5RVlUQ0dVdjFuNWdHVlB2YUcxZnZJbEdGSldlZklKeDZBTzdCWk5wMVhmejY1RHBfRVYwWG9zMkxiWTBBQWFfUnlqVkdpSkkxQWVYSWFhZkpleFB1X0FHRQ?oc=5",
-   "summary": "",
-   "time": "2026-12-06T23:25:13+08:00",
-   "date": "2026-12-06",
-   "sources": [
-    "21财经"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "数据合规",
-    "合规"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
    "title": "逾六成受检企业存在AI训练数据合规问题 提供者 Investing.com",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IdWhMTzdyNUMxMm1kZ2ZxYkpUMmFDaVV5TTdWSUFKTFN2OTVoQUdWWFNIVFhHSGJlQjIxN0pUUmoxaVNQbUJ1OGIxU1RLQnNXUldIVmUtSXUzLW1LclBBTzJBTks0blVpTUE?oc=5",
    "summary": "",
@@ -1634,42 +1631,24 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "Former CBS News manager sues Paramount over alleged employee data breach",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbGRHNHpkSUNLZDRpUTVETm1mTEgybGpsTThNQURZS0VDMXg0emRkUkJZczB1ek9WZmhpNk5aaWhmUVUtTGZTX3FZMUlKckdjVnZBQ2lUeDFKQzY2S0tPZFBDWTFnUm9PRE56Y0JTc004bmVrc1FlSHh3ZVpQTjFZcDZwNEdraU5LeUE?oc=5",
+   "title": "对接国家级交易平台！东莞律协数据合规专业人才培训班开班",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbWhjb2JjZGhBODJJcXdPSkJoYVVQNFJnVDBHY0tUWlB6ZE9PTUZDb29mM0xGNWh5RVlUQ0dVdjFuNWdHVlB2YUcxZnZJbEdGSldlZklKeDZBTzdCWk5wMVhmejY1RHBfRVYwWG9zMkxiWTBBQWFfUnlqVkdpSkkxQWVYSWFhZkpleFB1X0FHRQ?oc=5",
    "summary": "",
-   "time": "2026-12-06T06:19:55+08:00",
+   "time": "2026-12-06T23:25:13+08:00",
    "date": "2026-12-06",
    "sources": [
-    "Yahoo"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [
-    "data breach"
-   ],
-   "importance": 6.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "专家解读｜樊文飞：以制度创新释放公共数据价值为新质生产力发展蓄势赋能——《深圳市公共数据开放管理办法》解读",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qeTFSRjFKajNycWhwbTN0d2lRVGlQMEdzSFdNaFpVaGtqQUQ1enNDam53M1daU0ktNmtHMmMtaExNbjlQNWMybVdvVzI?oc=5",
-   "summary": "",
-   "time": "2026-12-06T09:00:00+08:00",
-   "date": "2026-12-06",
-   "sources": [
-    "凤凰网"
+    "21财经"
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 2.0,
+   "heat": 7.0,
    "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
+   "tags": [
+    "数据合规",
+    "合规"
+   ],
+   "importance": 7.0,
+   "kw_score": 5.0,
    "weight": 2.0,
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   }
@@ -2073,31 +2052,6 @@
     "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
    },
    {
-    "title": "中央网信办通报30款App个人信息收集使用问题|个人信息保护法|工信部|公安部|网络安全|小程序",
-    "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPSHJ0WWdBZ0ZNRUR3MW1GenpIV0pfd196dGRFb1VMU2pwaFB1YWl2WXVNTTVBcjBrZmFjU2d2QU1IMVE2ZVAxUkVDS3Bxb3VweTJTbGo4SVYtN0ZjbXhQd2pDUEoxVjMtQk5UdWJGRUEyVlFkTWVCaUkyQ3F6R2tBNTlrNDRwMmZlTnF5SWlmZkJHS2I5NU1tX3NjRjJMUXlxaHpIY04xZ2JoSUsyTnViTzFQa3EySFJpam1CR0UyTHNsMjlSTzVMS3dmYkdMRVN2OVpySHg5ZEZSLVc2QkN3c01id0JUTUtWVElwdDlleGdzS0tSYXRVa210cmlSWjV5czdZMy01clJZT2NObl9PN3M3b3VpSG1VcHktU04wTTBwZUdHSXJ5cFBDWS1TQm9aNEF5aFBHcEM4VFVqSWZwSURtOWcxY3lD?oc=5",
-    "summary": "",
-    "time": "2026-10-14T06:49:31+08:00",
-    "date": "2026-10-14",
-    "sources": [
-     "新浪新闻",
-     "环球网",
-     "搜狐网"
-    ],
-    "region": "国内",
-    "category": "执法处罚",
-    "heat": 15.0,
-    "hot": false,
-    "tags": [
-     "个人信息保护法",
-     "网络安全",
-     "个人信息"
-    ],
-    "importance": 17.5,
-    "kw_score": 9.0,
-    "weight": 2.0,
-    "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
-   },
-   {
     "title": "Norwegian DPA fines Xandr EUR 8 600 000 for unlawful processing of personal data",
     "url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-xandr-eur-8-600-000-for-unlawful-processing-of-personal-data_en",
     "summary": "Background information Date of final decision: 2 October 2026 National case Controller: Xandr Inc. Legal References: Article 6 (Lawfulness of processing), Article 9 (Processing o…",
@@ -2371,6 +2325,29 @@
     "importance": 15.5,
     "kw_score": 11.0,
     "weight": 2.0,
+    "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
+   },
+   {
+    "title": "Irish Data Protection Commission fines MTCH EUR 11 million following Inquiry into Tinder users’ personal data requests",
+    "url": "https://www.edpb.europa.eu/news/irish-data-protection-commission-fines-mtch-eur-11-million-following-inquiry-into-tinder-users_en",
+    "summary": "Background information Date of final decision: 13/11/2026 National case Controller: MTCH Technology Services Limited (“MTCH”) Legal References: Article 15 (Right to access by the…",
+    "time": "2026-11-17T20:00:00+08:00",
+    "date": "2026-11-17",
+    "sources": [
+     "EDPB 欧盟数据保护委员会"
+    ],
+    "region": "国际",
+    "category": "执法处罚",
+    "heat": 13.0,
+    "hot": false,
+    "tags": [
+     "data protection",
+     "enforcement",
+     "fine"
+    ],
+    "importance": 15.5,
+    "kw_score": 10.0,
+    "weight": 3.0,
     "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
    }
   ]
