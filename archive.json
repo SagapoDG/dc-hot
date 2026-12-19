@@ -111,29 +111,6 @@
   "weight": 2.0,
   "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
  },
- "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZZUktSG9vTHljekV5OFdhLTNuZU04RGROUnZVakpNcW1DbUZ4aEkxVFMyOEdiQnBJZEE2Q3F1SE9OZnR0UzZhYzM2VFNXamE0UWVkVzF1Mk9KNXg1djAwTlBJN1B2XzdmWi1ZblVWY3ZfV3V2?oc=5": {
-  "title": "DaVita $15 Million Data Breach Class Action Settlement",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZZUktSG9vTHljekV5OFdhLTNuZU04RGROUnZVakpNcW1DbUZ4aEkxVFMyOEdiQnBJZEE2Q3F1SE9OZnR0UzZhYzM2VFNXamE0UWVkVzF1Mk9KNXg1djAwTlBJN1B2XzdmWi1ZblVWY3ZfV3V2?oc=5",
-  "summary": "",
-  "time": "2026-10-20T04:59:12+08:00",
-  "date": "2026-10-20",
-  "sources": [
-   "Claim Depot"
-  ],
-  "region": "国际",
-  "category": "诉讼仲裁",
-  "heat": 8.0,
-  "hot": false,
-  "tags": [
-   "class action",
-   "data breach",
-   "settlement"
-  ],
-  "importance": 10.5,
-  "kw_score": 6.0,
-  "weight": 2.0,
-  "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
- },
  "https://mp.weixin.qq.com/s?src=11&timestamp=1792479867&ver=7037&signature=qEuIskSJO8FoLDdCGuDlftUzUWWyxEqljJ6sgcMoSbvqZHqnHCD-W3FwndE6iTzePRQDGc25pklY7MpjEapG4*kuuVmZqRfjUmrfWPYlwEQFmh9S-lG5g5q261TU81hn&new=1": {
   "title": "《大型个人信息处理者 个人信息保护 规定(征求意见稿)》系列解读(三):PIA备案如何影响产品上线?",
   "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1792479867&ver=7037&signature=qEuIskSJO8FoLDdCGuDlftUzUWWyxEqljJ6sgcMoSbvqZHqnHCD-W3FwndE6iTzePRQDGc25pklY7MpjEapG4*kuuVmZqRfjUmrfWPYlwEQFmh9S-lG5g5q261TU81hn&new=1",
@@ -265,29 +242,6 @@
   ],
   "importance": 10.0,
   "kw_score": 8.0,
-  "weight": 2.0,
-  "reason": "行业合规实践动态，可作为制度建设与对标参考。"
- },
- "https://mp.weixin.qq.com/s?src=11&timestamp=1792500610&ver=7038&signature=*udvYAQdb7*crLT0vBw8CtYjhEDXANlQOf-wbKl-IPziXNRfgGHU-sIU09BptNERXB6wBslHj*v8LoUsT3B3ZSbgesne4cGhxH2a4-COuB2J6mgWefT0kicUdZ6a9Mvw&new=1": {
-  "title": "数据 出境 合规 全景|一文理清我国跨境 数据 流动完整监管体系",
-  "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1792500610&ver=7038&signature=*udvYAQdb7*crLT0vBw8CtYjhEDXANlQOf-wbKl-IPziXNRfgGHU-sIU09BptNERXB6wBslHj*v8LoUsT3B3ZSbgesne4cGhxH2a4-COuB2J6mgWefT0kicUdZ6a9Mvw&new=1",
-  "summary": "过去五年,中国 数据 出境监管走出了一条清晰的曲线:从2017年《网络安全法》确立关键信息基础设施 数据 本地化,到2021—2022年...",
-  "time": "2026-10-20T07:01:06+08:00",
-  "date": "2026-10-20",
-  "sources": [
-   "微信公众号"
-  ],
-  "region": "国内",
-  "category": "行业实践",
-  "heat": 11.2,
-  "hot": false,
-  "tags": [
-   "网络安全法",
-   "网络安全",
-   "合规"
-  ],
-  "importance": 8.0,
-  "kw_score": 6.0,
   "weight": 2.0,
   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
  },
@@ -1777,7 +1731,7 @@
   "tags": [
    "data protection",
    "enforcement",
-   "Schrems"
+   "consent"
   ],
   "importance": 14.5,
   "kw_score": 12.0,
@@ -2453,7 +2407,7 @@
   "hot": false,
   "tags": [
    "data protection",
-   "Schrems",
+   "consent",
    "privacy"
   ],
   "importance": 14.5,
@@ -17664,8 +17618,8 @@
   "heat": 5.0,
   "hot": false,
   "tags": [
-   "法院",
-   "仲裁"
+   "仲裁",
+   "法院"
   ],
   "importance": 7.5,
   "kw_score": 3.0,
@@ -23549,9 +23503,9 @@
   "heat": 10.0,
   "hot": false,
   "tags": [
+   "EDPB",
    "fine",
-   "GDPR",
-   "EDPB"
+   "GDPR"
   ],
   "importance": 12.5,
   "kw_score": 8.0,
@@ -23572,9 +23526,9 @@
   "heat": 10.0,
   "hot": false,
   "tags": [
+   "EDPB",
    "fine",
-   "GDPR",
-   "EDPB"
+   "GDPR"
   ],
   "importance": 12.5,
   "kw_score": 8.0,
@@ -23653,8 +23607,8 @@
   "title": "Avoiding GDPR fines in the UK: what businesses need to know",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LRUVVVkExT0l0dThtbWlwdjByWmVQNk51X2hud3NiTmk3d0l4NGVjREJlRVo5NGdyRV9MSG41eXRlVzZrLTJFWnZBUDZuNzkwZXZnb3d1aVdwbFhLVmRzVElzMmZkaGxrNXZZ?oc=5",
   "summary": "",
-  "time": "2026-12-04T16:00:00+08:00",
-  "date": "2026-12-04",
+  "time": "2026-11-26T16:00:00+08:00",
+  "date": "2026-11-26",
   "sources": [
    "One.com"
   ],
@@ -26131,17 +26085,16 @@
   "time": "2026-11-25T16:44:28+08:00",
   "date": "2026-11-25",
   "sources": [
-   "Sohu",
-   "凤凰网"
+   "Sohu"
   ],
   "region": "国内",
   "category": "诉讼仲裁",
-  "heat": 6.0,
+  "heat": 4.0,
   "hot": false,
   "tags": [
    "仲裁"
   ],
-  "importance": 8.5,
+  "importance": 6.5,
   "kw_score": 2.0,
   "weight": 2.0,
   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
@@ -26737,7 +26690,7 @@
   "title": "国家数据局局长：中国算力总规模位居世界第二",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EVVVBekxJd1JGbVN3a2VEOXhldFJWYVpvbFlaVFpaVXpBb2I3NkNsbkUybzVZWGpIODBBUjhFb2NYS2o2QWprdHlFbncwTk5ZVnFmcVc0V181Z0RVbFNrYk41QVhicTRBS3ZaT21sSkk?oc=5",
   "summary": "",
-  "time": "2026-11-21T22:04:00+08:00",
+  "time": "2026-11-21T16:00:00+08:00",
   "date": "2026-11-21",
   "sources": [
    "中国新闻网"
@@ -27584,8 +27537,8 @@
   "heat": 4.0,
   "hot": false,
   "tags": [
-   "立法",
-   "条例"
+   "条例",
+   "立法"
   ],
   "importance": 4.0,
   "kw_score": 2.0,
@@ -27944,8 +27897,8 @@
   "heat": 6.0,
   "hot": false,
   "tags": [
-   "仲裁",
-   "裁决"
+   "裁决",
+   "仲裁"
   ],
   "importance": 8.5,
   "kw_score": 4.0,
@@ -28324,8 +28277,8 @@
   "hot": false,
   "tags": [
    "数据合规",
-   "合规",
-   "诉讼"
+   "诉讼",
+   "合规"
   ],
   "importance": 11.5,
   "kw_score": 7.0,
@@ -31090,8 +31043,8 @@
   "title": "Slovakia: National Council approves new personal data protection law",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2pXSVNLM3I5M2FuVDZLQk1ibkxxRWdrVXA1MVRiTDh3Vk5rbktGUEd5eTJ5OW9DRk9vNlBwN2Z4MkwzQTczcDlhWThhcHl6dHd5UjE3R3h2aHBCeVdUZWdCTThBODg3VU1ZTXY1VlBSZjBWZ1RyRmdjUFU3TnhXa1BaQ1p1UVRUcERqOXhkeXRDUXFfdlJPcUpmcmZYZFNtZFM0?oc=5",
   "summary": "",
-  "time": "2026-12-04T23:54:38+08:00",
-  "date": "2026-12-04",
+  "time": "2026-12-03T16:00:00+08:00",
+  "date": "2026-12-03",
   "sources": [
    "DataGuidance"
   ],
@@ -31273,9 +31226,9 @@
   "heat": 10.0,
   "hot": false,
   "tags": [
+   "EDPB",
    "fine",
-   "GDPR",
-   "EDPB"
+   "GDPR"
   ],
   "importance": 12.5,
   "kw_score": 8.0,
@@ -31904,8 +31857,8 @@
   "hot": false,
   "tags": [
    "cybersecurity",
-   "regulation",
-   "settlement"
+   "settlement",
+   "regulation"
   ],
   "importance": 11.5,
   "kw_score": 6.0,
@@ -32603,8 +32556,8 @@
   "heat": 10.0,
   "hot": false,
   "tags": [
-   "数据合规",
    "跨境数据",
+   "数据合规",
    "合规"
   ],
   "importance": 13.0,
@@ -32822,9 +32775,9 @@
   "heat": 10.0,
   "hot": false,
   "tags": [
-   "fine",
    "CCPA",
-   "GDPR"
+   "GDPR",
+   "fine"
   ],
   "importance": 12.5,
   "kw_score": 8.0,
@@ -34761,7 +34714,7 @@
   ],
   "region": "国内",
   "category": "行业实践",
-  "heat": 7.6,
+  "heat": 7.4,
   "hot": false,
   "tags": [],
   "importance": 6.0,
@@ -35058,7 +35011,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 4.7,
+  "heat": 4.6,
   "hot": false,
   "tags": [
    "arbitration"
@@ -35376,7 +35329,7 @@
   ],
   "region": "国内",
   "category": "诉讼仲裁",
-  "heat": 5.5,
+  "heat": 5.3,
   "hot": false,
   "tags": [
    "仲裁"
@@ -35439,7 +35392,7 @@
   ],
   "region": "国内",
   "category": "诉讼仲裁",
-  "heat": 9.4,
+  "heat": 9.2,
   "hot": false,
   "tags": [
    "privacy",
@@ -35484,7 +35437,7 @@
   ],
   "region": "国内",
   "category": "执法处罚",
-  "heat": 5.3,
+  "heat": 5.1,
   "hot": false,
   "tags": [
    "执法"
@@ -35547,7 +35500,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 9.7,
+  "heat": 9.5,
   "hot": false,
   "tags": [
    "settlement",
@@ -35677,7 +35630,7 @@
   ],
   "region": "国际",
   "category": "执法处罚",
-  "heat": 17.2,
+  "heat": 17.0,
   "hot": false,
   "tags": [
    "data protection",
@@ -35700,7 +35653,7 @@
   ],
   "region": "国际",
   "category": "执法处罚",
-  "heat": 17.2,
+  "heat": 17.0,
   "hot": false,
   "tags": [
    "data protection",
@@ -35723,7 +35676,7 @@
   ],
   "region": "国际",
   "category": "执法处罚",
-  "heat": 15.2,
+  "heat": 15.0,
   "hot": false,
   "tags": [
    "data protection",
@@ -35746,7 +35699,7 @@
   ],
   "region": "国际",
   "category": "执法处罚",
-  "heat": 15.2,
+  "heat": 15.0,
   "hot": false,
   "tags": [
    "data protection",
@@ -35769,7 +35722,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 10.6,
+  "heat": 10.4,
   "hot": false,
   "tags": [
    "class action",
@@ -35792,7 +35745,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 9.3,
+  "heat": 9.1,
   "hot": false,
   "tags": [
    "class action",
@@ -35861,7 +35814,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 8.5,
+  "heat": 8.3,
   "hot": false,
   "tags": [
    "data breach",
@@ -35927,7 +35880,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 6.0,
+  "heat": 5.8,
   "hot": false,
   "tags": [
    "arbitration"
@@ -35948,7 +35901,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 10.8,
+  "heat": 10.6,
   "hot": false,
   "tags": [
    "court",
@@ -36016,7 +35969,7 @@
   ],
   "region": "国际",
   "category": "个人信息保护",
-  "heat": 6.6,
+  "heat": 6.4,
   "hot": false,
   "tags": [
    "privacy"
@@ -36078,7 +36031,7 @@
   ],
   "region": "国际",
   "category": "行业实践",
-  "heat": 18.5,
+  "heat": 18.3,
   "hot": false,
   "tags": [
    "data protection",
@@ -36101,7 +36054,7 @@
   ],
   "region": "国内",
   "category": "行业实践",
-  "heat": 10.4,
+  "heat": 10.2,
   "hot": false,
   "tags": [
    "数据合规",
@@ -36126,8 +36079,8 @@
   "heat": 7.0,
   "hot": false,
   "tags": [
-   "GDPR",
-   "fine"
+   "fine",
+   "GDPR"
   ],
   "importance": 9.5,
   "kw_score": 5.0,
@@ -36145,12 +36098,12 @@
   ],
   "region": "国内",
   "category": "立法监管",
-  "heat": 9.2,
+  "heat": 9.1,
   "hot": false,
   "tags": [
    "个人信息",
-   "指南",
-   "隐私"
+   "隐私",
+   "指南"
   ],
   "importance": 9.0,
   "kw_score": 4.0,
@@ -36168,7 +36121,7 @@
   ],
   "region": "国内",
   "category": "行业实践",
-  "heat": 7.8,
+  "heat": 7.6,
   "hot": false,
   "tags": [
    "数据要素",
@@ -36190,7 +36143,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 7.3,
+  "heat": 7.1,
   "hot": false,
   "tags": [
    "arbitration"
@@ -36211,7 +36164,7 @@
   ],
   "region": "国际",
   "category": "个人信息保护",
-  "heat": 6.5,
+  "heat": 6.3,
   "hot": false,
   "tags": [
    "privacy"
@@ -36253,7 +36206,7 @@
   ],
   "region": "国内",
   "category": "行业实践",
-  "heat": 6.0,
+  "heat": 5.8,
   "hot": false,
   "tags": [
    "条例"
@@ -36274,7 +36227,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 12.6,
+  "heat": 12.4,
   "hot": false,
   "tags": [
    "settlement",
@@ -36297,7 +36250,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 8.7,
+  "heat": 8.6,
   "hot": false,
   "tags": [
    "data breach",
@@ -36312,14 +36265,14 @@
   "title": "Supreme Court rules national ID cannot be mandatory for banking services until data protection law is enacted",
   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdElJbnFtTDRoZDh5eXhxODlIR0ZoU3JRbnYxUkNjT1hldjFSbXVlYkcyS3AteWhpM1A1QUV1VV9BbEZIdlQxSFpZb0VIX1BFcUV1a1dfaGRDbThrYUZvOFk5b2VrM1AwVkgtTjhjaVhGaWZxanZHa29BSUw1S3lQbDFUUVduZzFMOVlfNzFpc1FmQXRrdXd5Qkw5WE11ZTlCTmtlOUtmYklacWZKT0c3bEdiUFBnWnQzQWZUTmlYdV9BbW5EOUx5Vm5EcV9OWHBWNnd2ZVlpTVN1QWcyTngtQTVzUXliMUZSN3I0?oc=5",
   "summary": "Supreme Court rules national ID cannot be mandatory for banking services until data protection law is enacted The Kathmandu Post",
-  "time": "2026-12-18T22:44:48+08:00",
+  "time": "2026-12-18T22:45:45+08:00",
   "date": "2026-12-18",
   "sources": [
    "The Kathmandu Post"
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 9.7,
+  "heat": 9.5,
   "hot": false,
   "tags": [
    "data protection",
@@ -36341,7 +36294,7 @@
   ],
   "region": "国内",
   "category": "行业实践",
-  "heat": 8.5,
+  "heat": 8.3,
   "hot": false,
   "tags": [
    "网信办"
@@ -36362,7 +36315,7 @@
   ],
   "region": "国际",
   "category": "个人信息保护",
-  "heat": 7.7,
+  "heat": 7.5,
   "hot": false,
   "tags": [
    "privacy"
@@ -36425,7 +36378,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 11.9,
+  "heat": 11.7,
   "hot": false,
   "tags": [
    "class action",
@@ -36448,7 +36401,7 @@
   ],
   "region": "国际",
   "category": "诉讼仲裁",
-  "heat": 11.0,
+  "heat": 10.8,
   "hot": false,
   "tags": [
    "investigation",
@@ -36494,7 +36447,7 @@
   ],
   "region": "国际",
   "category": "个人信息保护",
-  "heat": 6.7,
+  "heat": 6.5,
   "hot": false,
   "tags": [
    "privacy"
@@ -36503,5 +36456,77 @@
   "kw_score": 2.0,
   "weight": 2.0,
   "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWkt5dnFna01mU01ybXM0RUJuUk9UMmV1TzNVQ0dOczlFU3pNSWRZWHhQMlZXU0FPNXA3Zmg1eFpaMFZOY3g2dmFTVnpuWlZqRFZaNHVnaHlMQVRSakRtSHJMbkplU2Znd0pudlhTQjhwQzZ1ZC1JcFVwZEZtMGsyNlZqSk0?oc=5": {
+  "title": "Columbia Eye Clinic Data Breach Lawsuit Investigation",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWkt5dnFna01mU01ybXM0RUJuUk9UMmV1TzNVQ0dOczlFU3pNSWRZWHhQMlZXU0FPNXA3Zmg1eFpaMFZOY3g2dmFTVnpuWlZqRFZaNHVnaHlMQVRSakRtSHJMbkplU2Znd0pudlhTQjhwQzZ1ZC1JcFVwZEZtMGsyNlZqSk0?oc=5",
+  "summary": "",
+  "time": "2026-12-19T05:43:48+08:00",
+  "date": "2026-12-19",
+  "sources": [
+   "Claim Depot"
+  ],
+  "region": "国际",
+  "category": "诉讼仲裁",
+  "heat": 10.9,
+  "hot": false,
+  "tags": [
+   "investigation",
+   "data breach",
+   "lawsuit"
+  ],
+  "importance": 9.5,
+  "kw_score": 5.0,
+  "weight": 2.0,
+  "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+ },
+ "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0ZMcVEyTFJuZGpocjFPdU04UThvdWpadjlCSHFpOWh0dnBETE5vR2U5eTZGUWU1cFZ2NWJjbDB3UGYzZ1kwWU5qMXUxOXllZlB0eldJUk80NWhMNk9FbEpWRE1aRDh4cU1PbFRmRnlrWEM4Zm9ITGxRRGtmYmFqTXRqMUhTdw?oc=5": {
+  "title": "Five Valleys Urology Data Breach Lawsuit Investigation",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0ZMcVEyTFJuZGpocjFPdU04UThvdWpadjlCSHFpOWh0dnBETE5vR2U5eTZGUWU1cFZ2NWJjbDB3UGYzZ1kwWU5qMXUxOXllZlB0eldJUk80NWhMNk9FbEpWRE1aRDh4cU1PbFRmRnlrWEM4Zm9ITGxRRGtmYmFqTXRqMUhTdw?oc=5",
+  "summary": "",
+  "time": "2026-12-19T05:11:49+08:00",
+  "date": "2026-12-19",
+  "sources": [
+   "Claim Depot"
+  ],
+  "region": "国际",
+  "category": "诉讼仲裁",
+  "heat": 10.8,
+  "hot": false,
+  "tags": [
+   "investigation",
+   "data breach",
+   "lawsuit"
+  ],
+  "importance": 9.5,
+  "kw_score": 5.0,
+  "weight": 2.0,
+  "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5": {
+  "title": "Deloitte faces class-action lawsuit over US payroll data breach",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5",
+  "summary": "",
+  "time": "2026-12-19T00:51:15+08:00",
+  "date": "2026-12-19",
+  "sources": [
+   "https://www.big4news.com/",
+   "PCMag",
+   "NY Daily Record",
+   "GovTech",
+   "Telecompaper"
+  ],
+  "region": "国际",
+  "category": "诉讼仲裁",
+  "heat": 17.6,
+  "hot": false,
+  "tags": [
+   "data breach",
+   "lawsuit"
+  ],
+  "importance": 16.5,
+  "kw_score": 4.0,
+  "weight": 2.0,
+  "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
  }
 }
