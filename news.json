@@ -1,11 +1,10 @@
 {
- "generated_at": "2026-12-25T15:20:29.546596+08:00",
- "count": 111,
+ "generated_at": "2026-12-25T22:58:59.281335+08:00",
+ "count": 105,
  "highlight_count": 30,
  "errors": [
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168",
-  "Google News: HTTP Error 429: Too Many Requests"
+  "36氪: not well-formed (invalid token): line 10, column 168"
  ],
  "items": [
   {
@@ -19,7 +18,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.1,
+   "heat": 10.7,
    "hot": true,
    "tags": [
     "class action",
@@ -42,7 +41,7 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 10.8,
+   "heat": 10.4,
    "hot": true,
    "tags": [
     "fine",
@@ -64,7 +63,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.3,
+   "heat": 8.9,
    "hot": true,
    "tags": [
     "data breach",
@@ -74,6 +73,49 @@
    "kw_score": 4.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "Dutch Court’s Meta Glasses Ban Puts Europe’s Privacy Rules to the Test",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zcDF2Ql9vcnkxWm9VUUJLR0FXc003cEEyVXpKR0xTNnBWMXhybTIwZzRrUU80NzBlOGFuN0tTUjdoUEtUZmwxV1NmUEQxdHRYZllsdElka2UzWHpUWVY5U2lDVnhqT0V2WFJuNG84aV93bF9TdFZv?oc=5",
+   "summary": "",
+   "time": "2026-12-25T15:15:00+08:00",
+   "date": "2026-12-25",
+   "sources": [
+    "EU Today"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 8.6,
+   "hot": true,
+   "tags": [
+    "privacy",
+    "court"
+   ],
+   "importance": 7.5,
+   "kw_score": 3.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "国家数据局：深化数据要素赋能人工智能创新发展",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95NFdSaVg4VVd3RS1wdTNnZE02OUVNU1FNdkNYUHRqMExaR09EbUlILXdSRk93STZHSUVmWFNVRGxNSXJFX1dFazdSbU1aa1pEd01z?oc=5",
+   "summary": "",
+   "time": "2026-12-25T22:30:06+08:00",
+   "date": "2026-12-25",
+   "sources": [
+    "大河财立方"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 8.0,
+   "hot": false,
+   "tags": [
+    "数据要素"
+   ],
+   "importance": 4.0,
+   "kw_score": 2.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
    "title": "Erie Insurance cyberattack spurs three lawsuits within a week",
@@ -86,7 +128,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.4,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "lawsuit"
@@ -107,7 +149,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 6.7,
+   "heat": 6.3,
    "hot": false,
    "tags": [
     "条例"
@@ -128,12 +170,12 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 15.6,
+   "heat": 15.2,
    "hot": true,
    "tags": [
-    "GDPR",
     "隐私保护",
-    "隐私"
+    "GDPR",
+    "法院"
    ],
    "importance": 15.0,
    "kw_score": 11.0,
@@ -151,7 +193,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.9,
+   "heat": 9.5,
    "hot": true,
    "tags": [
     "class action",
@@ -174,7 +216,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.8,
+   "heat": 9.4,
    "hot": true,
    "tags": [
     "class action",
@@ -197,7 +239,7 @@
    ],
    "region": "国际",
    "category": "行业实践",
-   "heat": 9.8,
+   "heat": 9.4,
    "hot": true,
    "tags": [
     "data protection",
@@ -220,7 +262,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 9.4,
+   "heat": 9.0,
    "hot": true,
    "tags": [
     "数据合规",
@@ -242,7 +284,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.9,
+   "heat": 8.4,
    "hot": false,
    "tags": [
     "investigation",
@@ -265,12 +307,12 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 8.5,
+   "heat": 8.1,
    "hot": false,
    "tags": [
-    "罚款",
+    "隐私",
     "法院",
-    "隐私"
+    "罚款"
    ],
    "importance": 11.0,
    "kw_score": 4.0,
@@ -288,7 +330,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.8,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "data breach",
@@ -310,7 +352,7 @@
    ],
    "region": "国际",
    "category": "安全事件",
-   "heat": 6.5,
+   "heat": 6.1,
    "hot": false,
    "tags": [
     "fine"
@@ -331,7 +373,7 @@
    ],
    "region": "国内",
    "category": "安全事件",
-   "heat": 6.1,
+   "heat": 5.7,
    "hot": false,
    "tags": [
     "泄露",
@@ -353,7 +395,7 @@
    ],
    "region": "国际",
    "category": "个人信息保护",
-   "heat": 6.1,
+   "heat": 5.7,
    "hot": false,
    "tags": [
     "privacy"
@@ -374,7 +416,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 6.0,
+   "heat": 5.6,
    "hot": false,
    "tags": [
     "条例"
@@ -395,7 +437,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 5.0,
+   "heat": 4.5,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -414,7 +456,7 @@
    ],
    "region": "国内",
    "category": "立法监管",
-   "heat": 4.3,
+   "heat": 3.9,
    "hot": false,
    "tags": [],
    "importance": 5.0,
@@ -433,7 +475,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.6,
+   "heat": 8.2,
    "hot": false,
    "tags": [
     "class action",
@@ -456,7 +498,7 @@
    ],
    "region": "国际",
    "category": "跨境数据",
-   "heat": 8.5,
+   "heat": 8.1,
    "hot": false,
    "tags": [
     "data transfer",
@@ -479,7 +521,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.4,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "仲裁"
@@ -500,7 +542,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.8,
+   "heat": 6.4,
    "hot": false,
    "tags": [
     "class action",
@@ -522,7 +564,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.7,
+   "heat": 6.3,
    "hot": false,
    "tags": [
     "data breach",
@@ -540,11 +582,11 @@
    "time": "2026-12-23T09:42:00+08:00",
    "date": "2026-12-23",
    "sources": [
-    "www.jcrb.com"
+    "jcrb.com"
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 5.0,
+   "heat": 4.6,
    "hot": false,
    "tags": [
     "仲裁"
@@ -565,7 +607,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 4.6,
+   "heat": 4.2,
    "hot": false,
    "tags": [
     "lawsuit"
@@ -586,7 +628,7 @@
    ],
    "region": "国际",
    "category": "个人信息保护",
-   "heat": 4.6,
+   "heat": 4.2,
    "hot": false,
    "tags": [
     "privacy"
@@ -607,7 +649,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 4.6,
+   "heat": 4.2,
    "hot": false,
    "tags": [
     "arbitration"
@@ -616,25 +658,6 @@
    "kw_score": 2.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "国家发改委与国家数据局发文部署医疗数智化建设",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2QUl5Z2N6NGdadHd2cWt2enFZYTRxakFBUFp6WmMwajRTalNtc3RITmVmMmVNeWdnaXUyNHlZOGFZZzgtb2RZVXMtQzRJWVhTc3dKQzNBUFJ6YUZ1WWJGRQ?oc=5",
-   "summary": "",
-   "time": "2026-12-23T17:34:29+08:00",
-   "date": "2026-12-23",
-   "sources": [
-    "www.sdenews.cn"
-   ],
-   "region": "国内",
-   "category": "立法监管",
-   "heat": 3.5,
-   "hot": false,
-   "tags": [],
-   "importance": 5.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
   },
   {
    "title": "数据也能“换订单、换服务、换模型”！国家发改委、国家数据局启动数据赋能服务业扩能提质行动",
@@ -647,13 +670,32 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 3.5,
+   "heat": 3.1,
    "hot": false,
    "tags": [],
    "importance": 2.0,
    "kw_score": 0.0,
    "weight": 2.0,
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "国家发改委与国家数据局发文部署医疗数智化建设",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2QUl5Z2N6NGdadHd2cWt2enFZYTRxakFBUFp6WmMwajRTalNtc3RITmVmMmVNeWdnaXUyNHlZOGFZZzgtb2RZVXMtQzRJWVhTc3dKQzNBUFJ6YUZ1WWJGRQ?oc=5",
+   "summary": "",
+   "time": "2026-12-23T17:34:29+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "www.sdenews.cn"
+   ],
+   "region": "国内",
+   "category": "立法监管",
+   "heat": 3.0,
+   "hot": false,
+   "tags": [],
+   "importance": 5.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
   },
   {
    "title": "国家发展改革委国家数据局关于开展数据赋能服务业扩能提质行动的通知：4项行动16项重点任务",
@@ -666,7 +708,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 3.4,
+   "heat": 3.0,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -685,7 +727,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 3.2,
+   "heat": 2.8,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -796,7 +838,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.1,
+   "heat": 7.0,
    "hot": false,
    "tags": [
     "个人信息",
@@ -955,7 +997,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 4.6,
+   "heat": 4.5,
    "hot": false,
    "tags": [
     "法院",
@@ -1093,27 +1135,6 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "ShinyHunters 成员被控雇凶杀人",
-   "url": "https://www.solidot.org/story?sid=86232",
-   "summary": "数据盗窃和勒索组织 ShinyHunters 的一名成员/头目在荷兰被控雇凶杀人。荷兰于 2026 年 9 月中旬逮捕了 24 岁的 Pepijn van der Stap，他涉嫌策划 ShinyHunters 的勒索活动，以及雇凶谋杀该组织的创始成员——23 岁的 Adel Zohair El Mainy 和 28 岁的 Raphael Lenoir，…",
-   "time": "2026-12-22T18:26:34+08:00",
-   "date": "2026-12-22",
-   "sources": [
-    "Solidot"
-   ],
-   "region": "国内",
-   "category": "安全事件",
-   "heat": 2.7,
-   "hot": false,
-   "tags": [
-    "勒索"
-   ],
-   "importance": 2.5,
-   "kw_score": 1.0,
-   "weight": 1.5,
-   "reason": "数据安全事件通常伴随监管问询与索赔风险，可作为应急响应与合规复盘素材。"
-  },
-  {
    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
    "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
    "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of t…",
@@ -1133,6 +1154,27 @@
    "kw_score": 1.0,
    "weight": 1.5,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "ShinyHunters 成员被控雇凶杀人",
+   "url": "https://www.solidot.org/story?sid=86232",
+   "summary": "数据盗窃和勒索组织 ShinyHunters 的一名成员/头目在荷兰被控雇凶杀人。荷兰于 2026 年 9 月中旬逮捕了 24 岁的 Pepijn van der Stap，他涉嫌策划 ShinyHunters 的勒索活动，以及雇凶谋杀该组织的创始成员——23 岁的 Adel Zohair El Mainy 和 28 岁的 Raphael Lenoir，…",
+   "time": "2026-12-22T18:26:34+08:00",
+   "date": "2026-12-22",
+   "sources": [
+    "Solidot"
+   ],
+   "region": "国内",
+   "category": "安全事件",
+   "heat": 2.5,
+   "hot": false,
+   "tags": [
+    "勒索"
+   ],
+   "importance": 2.5,
+   "kw_score": 1.0,
+   "weight": 1.5,
+   "reason": "数据安全事件通常伴随监管问询与索赔风险，可作为应急响应与合规复盘素材。"
   },
   {
    "title": "Investors sue Australian data centre developer NextDC over 42% share price crash",
@@ -1761,10 +1803,10 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "国家数据局：合理把控数据基础设施建设投资规模 加强中央财政资金牵引",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82QVN3RTJjWTh6LXJIZFRUN3dzUmYxbEkwN1R3ZnhIUU1vVDh2SkhTZWtPTzkzSjZ1OXE5aUlYM1JCSUhkTDVBbDVTUjZ0cHMzU19jWHFSYWJkeWVDUXhDLTZn?oc=5",
+   "title": "国家数据局：到2028年 夯实数据基础设施技术生态和应用基础",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zYlVMUkRqUDFmb1dfMmxwaFNSRHEtYS0xRzBIb1NFYWNUQWNpS0w4TlNCdmczbGU2UUs5TS10a1JnM2h3QnN2UGl4NHh5M3ZNbkhmNGlsdjlIUW9TdXBPTFdR?oc=5",
    "summary": "",
-   "time": "2026-12-20T14:20:48+08:00",
+   "time": "2026-12-20T14:16:50+08:00",
    "date": "2026-12-20",
    "sources": [
     "证券之星"
@@ -1780,13 +1822,13 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "国家数据局：到2030年推动数据基础设施实现更广覆盖和按需互联",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0lEUGVJbUl4RFhkb19qc3hlME1wQlRPd2dlR1R6YkFlR0VCSHROUzVVU195SHNUeWpVcWIwNVBPNlNEOUZST1JzVllxSHJORHdBRU9Md1pyTTlNckpyUUZiQ01Ncm41V1VMX04ta21CR2JCVGROYzY1NHhKLTI1RmFaRHRUWGtWLUE?oc=5",
+   "title": "国家数据局：合理把控数据基础设施建设投资规模 加强中央财政资金牵引",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82QVN3RTJjWTh6LXJIZFRUN3dzUmYxbEkwN1R3ZnhIUU1vVDh2SkhTZWtPTzkzSjZ1OXE5aUlYM1JCSUhkTDVBbDVTUjZ0cHMzU19jWHFSYWJkeWVDUXhDLTZn?oc=5",
    "summary": "",
-   "time": "2026-12-20T20:31:18+08:00",
+   "time": "2026-12-20T14:20:48+08:00",
    "date": "2026-12-20",
    "sources": [
-    "huacheng.gz-cmc.com"
+    "证券之星"
    ],
    "region": "国内",
    "category": "行业实践",
@@ -1818,13 +1860,13 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "国家数据局：紧扣“夯基、提质”阶段性目标，完善“3+6+N”设施架构",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XdXhfVmFCWjNrOGpFc3FOdlVta0E5S3JJdERmTzFXSy01WU9meDVJT01rQXVXeDQ2VW5xTnk2X29oVnBrT1RqYXV6UQ?oc=5",
+   "title": "国家数据局：到2030年推动数据基础设施实现更广覆盖和按需互联",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc0lEUGVJbUl4RFhkb19qc3hlME1wQlRPd2dlR1R6YkFlR0VCSHROUzVVU195SHNUeWpVcWIwNVBPNlNEOUZST1JzVllxSHJORHdBRU9Md1pyTTlNckpyUUZiQ01Ncm41V1VMX04ta21CR2JCVGROYzY1NHhKLTI1RmFaRHRUWGtWLUE?oc=5",
    "summary": "",
-   "time": "2026-12-20T15:08:38+08:00",
+   "time": "2026-12-20T20:31:18+08:00",
    "date": "2026-12-20",
    "sources": [
-    "手机新浪网"
+    "huacheng.gz-cmc.com"
    ],
    "region": "国内",
    "category": "行业实践",
@@ -1863,6 +1905,25 @@
    "date": "2026-12-20",
    "sources": [
     "搜狐网"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 2.0,
+   "hot": false,
+   "tags": [],
+   "importance": 2.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "国家数据局：紧扣“夯基、提质”阶段性目标，完善“3+6+N”设施架构",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XdXhfVmFCWjNrOGpFc3FOdlVta0E5S3JJdERmTzFXSy01WU9meDVJT01rQXVXeDQ2VW5xTnk2X29oVnBrT1RqYXV6UQ?oc=5",
+   "summary": "",
+   "time": "2026-12-20T15:08:38+08:00",
+   "date": "2026-12-20",
+   "sources": [
+    "手机新浪网"
    ],
    "region": "国内",
    "category": "行业实践",
@@ -2155,205 +2216,6 @@
    "kw_score": 0.0,
    "weight": 2.0,
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "End of year message from EDPB Chair Anu Talus",
-   "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
-   "summary": "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more…",
-   "time": "2026-12-18T20:00:00+08:00",
-   "date": "2026-12-18",
-   "sources": [
-    "EDPB 欧盟数据保护委员会"
-   ],
-   "region": "国际",
-   "category": "行业实践",
-   "heat": 15.0,
-   "hot": true,
-   "tags": [
-    "data protection",
-    "enforcement",
-    "regulation"
-   ],
-   "importance": 15.0,
-   "kw_score": 12.0,
-   "weight": 3.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "FTC Announces Record Children’s Privacy Settlement Over Google’s Gemini AI Chatbot",
-   "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot",
-   "summary": "On December 16, 2026, the Federal Trade Commission announced a proposed settlement with Google to resolve allegations the company violated the Children’s Online Privacy Protectio…",
-   "time": "2026-12-18T22:00:01+08:00",
-   "date": "2026-12-18",
-   "sources": [
-    "Hunton 隐私与信息安全博客"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 9.0,
-   "hot": false,
-   "tags": [
-    "settlement",
-    "privacy",
-    "FTC"
-   ],
-   "importance": 11.5,
-   "kw_score": 6.0,
-   "weight": 3.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "$1.2M healthcare billing company data breach class action settlement",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaUJxdkV2QWwtNFNpNHZKMkFNcVEzX19iUFRmRFNTYVZSZ1dJdmVnX1EzLWd0LV84Q0MtRW5qTEV3Z3AzYU5VM1o0RHhLbk5nSko2ZExucnJFODBYeTlOTkdxbkR6eEdzb3RIc09Bamwza0ZuTUxYMW1uVnlqcEM1cUVmQ3ZZYnVPYl9RNDFuYzgtUklNTFBsNzI2N3RuTS1kMWFuV3RPMUJYeDRwT0VlOU1iRkd1OVVsVWJxX2s1RG5nTjZ0aVFzUEcyVjE0ZDVlQng5UWxjNEU?oc=5",
-   "summary": "",
-   "time": "2026-12-18T22:03:51+08:00",
-   "date": "2026-12-18",
-   "sources": [
-    "Top Class Actions"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 8.0,
-   "hot": false,
-   "tags": [
-    "class action",
-    "data breach",
-    "settlement"
-   ],
-   "importance": 10.5,
-   "kw_score": 6.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "全国首发！《生物医药企业出海数据合规白皮书》为生物医药企业出海立起“合规坐标”",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVVLeURaYnZGYVRTVVJJU0JYd3N5MFpfTGJqTnNtbUVLeUdBWU5DVWVnVlFyNEcxWFJsUHU4YXRKNGUybEFLSmxsbFFjT0NPUmR0aHlRalpmTndfWVk1T29IMEs0SG56U0F5MTBQSjNkX1U5RGozc2c5OGp5ZUllaURXMnJMejVUNEE?oc=5",
-   "summary": "全国首发！《生物医药企业出海数据合规白皮书》为生物医药企业出海立起“合规坐标” 苏州工业园区管理委员会",
-   "time": "2026-12-18T17:35:00+08:00",
-   "date": "2026-12-18",
-   "sources": [
-    "苏州工业园区管理委员会"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "数据合规",
-    "合规"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "全国首发！《生物医药企业出海数据合规白皮书》为生物医药企业出海立起“合规坐标”",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2VQV3VhOU1MWGIwdndRamJvNEI0WjFTS0dJQzlPVlVoRndCMHpKdmVYRExSQk0xTVJsM0RQOVlMLW45VHpFdmg2M0Q2TmFLckxiVHlUdTNRRjFYWXlRTVBYcUw3RmIyY2ZZYTRMejhiUE8xVUFCYjA4Wkx3MXp1cXpCYjlxUlBl?oc=5",
-   "summary": "全国首发！《生物医药企业出海数据合规白皮书》为生物医药企业出海立起“合规坐标” 苏州工业园区管理委员会",
-   "time": "2026-12-18T17:35:00+08:00",
-   "date": "2026-12-18",
-   "sources": [
-    "苏州工业园区管理委员会"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "数据合规",
-    "合规"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "全国首发！《生物医药企业出海数据合规白皮书》为生物医药企业出海立起“合规坐标”",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMHk1MW9KNzVKOG95SEV1UHpOVHFNM1RFUGE3eFp0MkV6Qkk1ZEVfb2tVRDZKaXpJUEZHdXdDUmVwNkpFWlp4QlJfOGFoSjNnWnRQMlVMelJVU2thdV80aGdDRlJqNDdnZjk0TkQxWDgxWHg2bTIzYmVUVGtVLUtSZVdEQzljVk1Ecmc?oc=5",
-   "summary": "全国首发！《生物医药企业出海数据合规白皮书》为生物医药企业出海立起“合规坐标” 苏州工业园区管理委员会",
-   "time": "2026-12-18T17:35:00+08:00",
-   "date": "2026-12-18",
-   "sources": [
-    "苏州工业园区管理委员会"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "数据合规",
-    "合规"
-   ],
-   "importance": 7.0,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "Supreme Court rules national ID cannot be mandatory for banking services until data protection law is enacted",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdElJbnFtTDRoZDh5eXhxODlIR0ZoU3JRbnYxUkNjT1hldjFSbXVlYkcyS3AteWhpM1A1QUV1VV9BbEZIdlQxSFpZb0VIX1BFcUV1a1dfaGRDbThrYUZvOFk5b2VrM1AwVkgtTjhjaVhGaWZxanZHa29BSUw1S3lQbDFUUVduZzFMOVlfNzFpc1FmQXRrdXd5Qkw5WE11ZTlCTmtlOUtmYklacWZKT0c3bEdiUFBnWnQzQWZUTmlYdV9BbW5EOUx5Vm5EcV9OWHBWNnd2ZVlpTVN1QWcyTngtQTVzUXliMUZSN3I0?oc=5",
-   "summary": "Supreme Court rules national ID cannot be mandatory for banking services until data protection law is enacted The Kathmandu Post",
-   "time": "2026-12-18T22:45:45+08:00",
-   "date": "2026-12-18",
-   "sources": [
-    "The Kathmandu Post"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "data protection",
-    "court"
-   ],
-   "importance": 11.5,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "嘉定区委网信办翁震一行来访盖世集团，聚焦汽车产业数据服务",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wZXotWWpEUm01ZmNYcFZZUFV2UkVtQzB6VDgxbW9Bb2Yxa2pOcDFtUkxuRE9aeEFUcGhJcU5IeUwwcUp4SXgyeGllOFdWNTdnMlJrZC10TUVWTTQ?oc=5",
-   "summary": "",
-   "time": "2026-12-18T20:17:37+08:00",
-   "date": "2026-12-18",
-   "sources": [
-    "汽车之家"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 5.0,
-   "hot": false,
-   "tags": [
-    "网信办"
-   ],
-   "importance": 5.0,
-   "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "Buy now, pay later? After two legal setbacks, Saavedra’s CREIT looks to former owner Sindicatum to cover P430-million arbitration award",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcjJoelg1TDljMjU0ZTlQYUZGTHljclZEcFlSYnNvQ1lhOF8zRjdLM245Q012UzdYY1RSNDVCcHFCcmxyQ2xLWVM3LVJEcnlxUjJIYmRIWE1Yd1VkWnRGQ2xsdndkNDFOUGRzSElILUUwYVctaVlfd09fdlRNajR2cFRXTW9zenZDSlo1ZUp5LTJhb1VwcGk2MTdrT3NXamhrbzBJSmdPaWtNRFBEYUd4aGZKV3NNcGsyTm52a3hLV0pzdTBqZmZfU3VMOVRudVFSck91S1JQcG9YNFlPUHpFREJYbVVmUEJUTElr?oc=5",
-   "summary": "Buy now, pay later? After two legal setbacks, Saavedra’s CREIT looks to former owner Sindicatum to cover P430-million arbitration award Bilyonaryo Business",
-   "time": "2026-12-18T16:03:16+08:00",
-   "date": "2026-12-18",
-   "sources": [
-    "Bilyonaryo Business"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [
-    "arbitration"
-   ],
-   "importance": 6.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
    "title": "Privacy Laws: What Global Legislation Means for DooH",
@@ -2791,7 +2653,7 @@
     "tags": [
      "data protection",
      "enforcement",
-     "GDPR"
+     "fine"
     ],
     "importance": 17.5,
     "kw_score": 12.0,
@@ -2860,7 +2722,7 @@
     "tags": [
      "data protection",
      "privacy",
-     "GDPR"
+     "fine"
     ],
     "importance": 17.5,
     "kw_score": 12.0,
@@ -2906,7 +2768,7 @@
     "tags": [
      "data protection",
      "data breach",
-     "GDPR"
+     "fine"
     ],
     "importance": 17.5,
     "kw_score": 12.0,
@@ -2975,7 +2837,7 @@
     "tags": [
      "data protection",
      "regulation",
-     "GDPR"
+     "fine"
     ],
     "importance": 16.5,
     "kw_score": 11.0,
@@ -2997,8 +2859,8 @@
     "hot": false,
     "tags": [
      "enforcement",
-     "privacy",
-     "penalty"
+     "penalty",
+     "privacy"
     ],
     "importance": 16.5,
     "kw_score": 11.0,
