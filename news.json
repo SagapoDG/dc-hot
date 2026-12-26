@@ -1,12 +1,35 @@
 {
- "generated_at": "2026-12-26T04:27:58.892085+08:00",
+ "generated_at": "2026-12-26T08:26:02.695993+08:00",
  "count": 100,
  "highlight_count": 30,
  "errors": [
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
-  "36氪: not well-formed (invalid token): line 10, column 168"
+  "36氪: not well-formed (invalid token): line 10, column 168",
+  "Google News: HTTP Error 429: Too Many Requests",
+  "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
+  {
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enab…",
+   "time": "2026-12-26T06:10:54+08:00",
+   "date": "2026-12-26",
+   "sources": [
+    "The Hacker News"
+   ],
+   "region": "国际",
+   "category": "执法处罚",
+   "heat": 7.4,
+   "hot": false,
+   "tags": [
+    "enforcement"
+   ],
+   "importance": 6.0,
+   "kw_score": 2.0,
+   "weight": 1.5,
+   "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
+  },
   {
    "title": "Did the Wear Howell data breach impact your information? Find out more about a class action settlement.",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWVGs0bXB0VUNCU1cxaThTNmEwTDJZRm11cVdON1ZBQ2tEc09ZT2c5SjBJRVFJcEVYcE5hWUdibXdTbWdFTkltR2pDMWdhSkpzZ3BqdHljZzFKTGJGUDhHNzhRZEw?oc=5",
@@ -18,7 +41,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.4,
+   "heat": 10.2,
    "hot": true,
    "tags": [
     "class action",
@@ -31,7 +54,7 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
-   "title": "GDPR Fines: Poland Hits DPD, Glovo for €4.13M",
+   "title": "Poland Fines DPD & Glovo €4.13M in GDPR Crackdown",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FVTBXMzdfbmNjQkMySEJRaDJ0YnN2V2FnS3V2Sld5MFUyeXBRcGs2WGc3eFdpMTdGWnN5N1g4UXNOeEhHTXd3bEpIblJCcEdRa21NUVBXaExQaEtXT0hKNE5UNkEyUHNHYWx4WElyOU1WNS1MRlQyRXpLMDZyZnc?oc=5",
    "summary": "",
    "time": "2026-12-25T12:18:33+08:00",
@@ -41,7 +64,7 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 10.1,
+   "heat": 9.9,
    "hot": true,
    "tags": [
     "fine",
@@ -64,7 +87,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 9.7,
+   "heat": 9.4,
    "hot": true,
    "tags": [
     "数据要素"
@@ -85,7 +108,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.6,
+   "heat": 8.4,
    "hot": true,
    "tags": [
     "data breach",
@@ -107,8 +130,8 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.3,
-   "hot": true,
+   "heat": 8.0,
+   "hot": false,
    "tags": [
     "privacy",
     "court"
@@ -129,7 +152,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 7.7,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "数据要素"
@@ -150,7 +173,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.6,
+   "heat": 6.4,
    "hot": false,
    "tags": [
     "lawsuit"
@@ -171,7 +194,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 6.0,
+   "heat": 5.8,
    "hot": false,
    "tags": [
     "条例"
@@ -192,12 +215,12 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 14.9,
+   "heat": 14.7,
    "hot": true,
    "tags": [
     "GDPR",
     "隐私保护",
-    "裁决"
+    "罚款"
    ],
    "importance": 15.0,
    "kw_score": 11.0,
@@ -215,7 +238,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.2,
+   "heat": 9.0,
    "hot": true,
    "tags": [
     "class action",
@@ -238,7 +261,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.1,
+   "heat": 8.9,
    "hot": true,
    "tags": [
     "class action",
@@ -261,7 +284,7 @@
    ],
    "region": "国际",
    "category": "行业实践",
-   "heat": 9.1,
+   "heat": 8.9,
    "hot": true,
    "tags": [
     "data protection",
@@ -284,7 +307,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 8.7,
+   "heat": 8.4,
    "hot": true,
    "tags": [
     "数据合规",
@@ -306,7 +329,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.1,
+   "heat": 7.9,
    "hot": false,
    "tags": [
     "investigation",
@@ -329,11 +352,11 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.8,
+   "heat": 7.5,
    "hot": false,
    "tags": [
-    "法院",
     "罚款",
+    "法院",
     "隐私"
    ],
    "importance": 11.0,
@@ -352,7 +375,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.1,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "data breach",
@@ -374,7 +397,7 @@
    ],
    "region": "国际",
    "category": "安全事件",
-   "heat": 5.8,
+   "heat": 5.6,
    "hot": false,
    "tags": [
     "fine"
@@ -395,11 +418,11 @@
    ],
    "region": "国内",
    "category": "安全事件",
-   "heat": 5.4,
+   "heat": 5.2,
    "hot": false,
    "tags": [
-    "指南",
-    "泄露"
+    "泄露",
+    "指南"
    ],
    "importance": 3.5,
    "kw_score": 2.0,
@@ -417,7 +440,7 @@
    ],
    "region": "国际",
    "category": "个人信息保护",
-   "heat": 5.4,
+   "heat": 5.1,
    "hot": false,
    "tags": [
     "privacy"
@@ -438,7 +461,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 5.3,
+   "heat": 5.1,
    "hot": false,
    "tags": [
     "条例"
@@ -459,7 +482,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 4.2,
+   "heat": 4.0,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -478,7 +501,7 @@
    ],
    "region": "国内",
    "category": "立法监管",
-   "heat": 3.6,
+   "heat": 3.4,
    "hot": false,
    "tags": [],
    "importance": 5.0,
@@ -498,7 +521,7 @@
    "region": "国际",
    "category": "诉讼仲裁",
    "heat": 8.0,
-   "hot": false,
+   "hot": true,
    "tags": [
     "class action",
     "data breach",
@@ -542,7 +565,7 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 7.8,
+   "heat": 7.5,
    "hot": false,
    "tags": [
     "fine",
@@ -552,6 +575,29 @@
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
+  },
+  {
+   "title": "Parchment Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CZGNEVHNsMmJWUjV2REd4UTZENUhUaE9oQXNSTmROMHJ4SlNnQWlrMVhLampUQVdBMlhtR1l2ZHpqSU54TTZNSWtXVkRKcGduS2VnQm5vUUtjdEY5Z00zZW5ITGhkUUpvVjkwWnRIVDFvNGFiUFVN?oc=5",
+   "summary": "",
+   "time": "2026-12-23T05:06:25+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "Claim Depot"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 7.0,
+   "hot": false,
+   "tags": [
+    "investigation",
+    "data breach",
+    "lawsuit"
+   ],
+   "importance": 9.5,
+   "kw_score": 5.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
    "title": "海南披露商事仲裁与调解阶段性数据",
@@ -565,35 +611,13 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.7,
+   "heat": 6.5,
    "hot": false,
    "tags": [
     "仲裁"
    ],
    "importance": 8.5,
    "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "Proposed class action filed over Loblaws data breach affecting 2 million Canadians",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjR0OVBRUEViX2p5ZkpyRm04cVIzVHJKYlluY2J3THJfV2daYkh5TlVueGhiZmRueG0wajdrLU9NQTg1bjM1bDBRdWF4dUZVVHF2bzRmM3g0S3Q3bjlNZjd3TFdMbURodDZqYzhSZVdYQlpON1lma0hncVAzTkF1aFk3dDdsb1hid1pZVnQ2X0cwb0ZSM3lBYzdwU0JsTXZmek1yUDN4UC1uV0Y2VHRyMnYwLVFKWFE1MFZQM3l2MGxqbmc?oc=5",
-   "summary": "",
-   "time": "2026-12-23T06:01:54+08:00",
-   "date": "2026-12-23",
-   "sources": [
-    "WestCentralOnline"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 6.1,
-   "hot": false,
-   "tags": [
-    "class action",
-    "data breach"
-   ],
-   "importance": 8.5,
-   "kw_score": 4.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
@@ -620,6 +644,28 @@
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
   {
+   "title": "Proposed class action filed over Loblaws data breach affecting 2 million Canadians",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjR0OVBRUEViX2p5ZkpyRm04cVIzVHJKYlluY2J3THJfV2daYkh5TlVueGhiZmRueG0wajdrLU9NQTg1bjM1bDBRdWF4dUZVVHF2bzRmM3g0S3Q3bjlNZjd3TFdMbURodDZqYzhSZVdYQlpON1lma0hncVAzTkF1aFk3dDdsb1hid1pZVnQ2X0cwb0ZSM3lBYzdwU0JsTXZmek1yUDN4UC1uV0Y2VHRyMnYwLVFKWFE1MFZQM3l2MGxqbmc?oc=5",
+   "summary": "",
+   "time": "2026-12-23T06:01:54+08:00",
+   "date": "2026-12-23",
+   "sources": [
+    "WestCentralOnline"
+   ],
+   "region": "国际",
+   "category": "诉讼仲裁",
+   "heat": 6.0,
+   "hot": false,
+   "tags": [
+    "class action",
+    "data breach"
+   ],
+   "importance": 8.5,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
    "title": "上海政法学院国际法学院（国际仲裁学院）副教授冯硕：明确数字货币主权的形塑基础与路径",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuZjNFYVh1TFNham1Ba0xyTUplM0xFN0VEMzFZczZEOC01UXhtdlBOdVRUSHFzYVlCMURPQkt2Q0lSeFlORFo3eXZJTUdHTDR0b3g5bUEwb25hOTZfd0loSHcxdkx4cGN3d3F6Zlhqek9fdw?oc=5",
    "summary": "",
@@ -630,7 +676,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 4.3,
+   "heat": 4.1,
    "hot": false,
    "tags": [
     "仲裁"
@@ -714,7 +760,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 2.8,
+   "heat": 2.6,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -733,7 +779,7 @@
    ],
    "region": "国内",
    "category": "立法监管",
-   "heat": 2.7,
+   "heat": 2.5,
    "hot": false,
    "tags": [],
    "importance": 5.0,
@@ -752,7 +798,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 2.7,
+   "heat": 2.4,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -771,7 +817,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 2.5,
+   "heat": 2.3,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -886,8 +932,8 @@
    "hot": false,
    "tags": [
     "个人信息",
-    "法院",
-    "诉讼"
+    "诉讼",
+    "法院"
    ],
    "importance": 9.5,
    "kw_score": 5.0,
@@ -1284,27 +1330,6 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "广州国际仲裁院巴西联络办公室在圣保罗揭牌",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtU2dIMzd3LVpNWHE0Undma1FQZjg5V0RjN09LQUgtVDNFSDFnakVQUEpsMnVHekJoQXQtV1NtMXROOHl0WGhwX0JzMjVGWUlQMkE?oc=5",
-   "summary": "",
-   "time": "2026-12-21T15:08:15+08:00",
-   "date": "2026-12-21",
-   "sources": [
-    "搜狐网"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [
-    "仲裁"
-   ],
-   "importance": 6.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
    "title": "The Paris International Arbitration Newsletter – Special festive edition - December 2026",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQR3lwN09nUnN6bWRyTGtJY1dfNzFZVUhGNmlYWkhZa2xHazU1MmZLdzhsbXkwcXpOaERGbEhLbTEwQ2NnNGpQV2ZISi1Uc0Q0Q0FBNl9QOW5XUF9OMnl6RmxnNzh2UGxVNGw4LXlqbDF0SXdRSlRvYU11S2hqd0VLRkRGbUFhMGxHTnJlWmRqUzhwajJVV29fSk9mZFhVaGk1OVRDU0kwMERCMFBQc005Zi12UUUtcXZZejhMZThicG0tWV9LVlJxelNmeWpMSldhUE9mZE84cERCU0ZKOEFHY1dvY2lDdGRsN1NVSExSVlliOFIyMEFoSFFWdjM1V19Id0s4?oc=5",
    "summary": "",
@@ -1403,6 +1428,27 @@
    "hot": false,
    "tags": [
     "lawsuit"
+   ],
+   "importance": 6.5,
+   "kw_score": 2.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "广州国际仲裁院巴西联络办公室在圣保罗揭牌",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtU2dIMzd3LVpNWHE0Undma1FQZjg5V0RjN09LQUgtVDNFSDFnakVQUEpsMnVHekJoQXQtV1NtMXROOHl0WGhwX0JzMjVGWUlQMkE?oc=5",
+   "summary": "",
+   "time": "2026-12-21T15:08:15+08:00",
+   "date": "2026-12-21",
+   "sources": [
+    "搜狐网"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 4.0,
+   "hot": false,
+   "tags": [
+    "仲裁"
    ],
    "importance": 6.5,
    "kw_score": 2.0,
@@ -2015,52 +2061,6 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "Columbia Eye Clinic Data Breach Lawsuit Investigation",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWkt5dnFna01mU01ybXM0RUJuUk9UMmV1TzNVQ0dOczlFU3pNSWRZWHhQMlZXU0FPNXA3Zmg1eFpaMFZOY3g2dmFTVnpuWlZqRFZaNHVnaHlMQVRSakRtSHJMbkplU2Znd0pudlhTQjhwQzZ1ZC1JcFVwZEZtMGsyNlZqSk0?oc=5",
-   "summary": "",
-   "time": "2026-12-19T05:43:48+08:00",
-   "date": "2026-12-19",
-   "sources": [
-    "Claim Depot"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "investigation",
-    "data breach",
-    "lawsuit"
-   ],
-   "importance": 9.5,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "Five Valleys Urology Data Breach Lawsuit Investigation",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0ZMcVEyTFJuZGpocjFPdU04UThvdWpadjlCSHFpOWh0dnBETE5vR2U5eTZGUWU1cFZ2NWJjbDB3UGYzZ1kwWU5qMXUxOXllZlB0eldJUk80NWhMNk9FbEpWRE1aRDh4cU1PbFRmRnlrWEM4Zm9ITGxRRGtmYmFqTXRqMUhTdw?oc=5",
-   "summary": "",
-   "time": "2026-12-19T05:11:49+08:00",
-   "date": "2026-12-19",
-   "sources": [
-    "Claim Depot"
-   ],
-   "region": "国际",
-   "category": "诉讼仲裁",
-   "heat": 7.0,
-   "hot": false,
-   "tags": [
-    "investigation",
-    "data breach",
-    "lawsuit"
-   ],
-   "importance": 9.5,
-   "kw_score": 5.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
    "title": "尊界V800踏板支架断裂调查结果发布：支架结构强度设计存在问题",
    "url": "https://www.cnbeta.com.tw/articles/tech/1591502.htm",
    "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组今日发布关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报。通报称，调查组赴涉事企业开展现场核查，封存抽取有关样车和制动踏板总成样件，问询相关人员，调取并审查有关文档、视频、数据和模型等资料；委托具备资质的专业机构、高校和科研院所开展物证鉴定、理化检测、仿真分析和试验验证；组织相关领域专家开展制动…",
@@ -2537,7 +2537,7 @@
     "tags": [
      "data protection",
      "enforcement",
-     "fine"
+     "GDPR"
     ],
     "importance": 17.5,
     "kw_score": 12.0,
@@ -2606,7 +2606,7 @@
     "tags": [
      "data protection",
      "privacy",
-     "fine"
+     "GDPR"
     ],
     "importance": 17.5,
     "kw_score": 12.0,
@@ -2652,7 +2652,7 @@
     "tags": [
      "data protection",
      "data breach",
-     "fine"
+     "GDPR"
     ],
     "importance": 17.5,
     "kw_score": 12.0,
@@ -2721,7 +2721,7 @@
     "tags": [
      "data protection",
      "regulation",
-     "fine"
+     "GDPR"
     ],
     "importance": 16.5,
     "kw_score": 11.0,
@@ -2743,39 +2743,13 @@
     "hot": false,
     "tags": [
      "enforcement",
-     "penalty",
-     "privacy"
+     "privacy",
+     "penalty"
     ],
     "importance": 16.5,
     "kw_score": 11.0,
     "weight": 3.0,
     "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
-   },
-   {
-    "title": "Deloitte faces class-action lawsuit over US payroll data breach",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5",
-    "summary": "",
-    "time": "2026-12-19T00:51:15+08:00",
-    "date": "2026-12-19",
-    "sources": [
-     "https://www.big4news.com/",
-     "Yahoo Finance",
-     "GovTech",
-     "NY Daily Record",
-     "Telecompaper"
-    ],
-    "region": "国际",
-    "category": "诉讼仲裁",
-    "heat": 14.0,
-    "hot": false,
-    "tags": [
-     "data breach",
-     "lawsuit"
-    ],
-    "importance": 16.5,
-    "kw_score": 4.0,
-    "weight": 2.0,
-    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
    },
    {
     "title": "高朋观点 | 从网信办典型执法案例看 个人信息保护",
@@ -2817,6 +2791,29 @@
      "数据合规",
      "EDPB",
      "数据安全"
+    ],
+    "importance": 15.5,
+    "kw_score": 11.0,
+    "weight": 2.0,
+    "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
+   },
+   {
+    "title": "数据合规 与AI治理资讯(11.5-11.11)丨欧盟委员会提出《数字公平法》,与消费者保护合作条例修订并行,罚款上限提至全球营业额6%等",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1795028313&ver=7096&signature=XBYaLYh3hI97oaT8-1SaJ1yRAObMqYwIzanUj0xvlBTQ22SSmTFsBLxjI696RnNOi1OCBHYs5J0cFlR-xwed3rhbRMWAI*n9qkxbXUfGJAqiA*AVsf83tXZvQ2biIV-d&new=1",
+    "summary": "判决把 合规 压力移到了两处:成员国立法必须确保 数据 安全与个人 数据 保护要求确实存在于其他规范中,而非留白;运营商在部署与运...",
+    "time": "2026-11-18T22:47:39+08:00",
+    "date": "2026-11-18",
+    "sources": [
+     "微信公众号"
+    ],
+    "region": "国内",
+    "category": "执法处罚",
+    "heat": 16.8,
+    "hot": false,
+    "tags": [
+     "数据合规",
+     "合规",
+     "判决"
     ],
     "importance": 15.5,
     "kw_score": 11.0,
