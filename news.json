@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T11:35:59.623965+08:00",
- "count": 103,
+ "generated_at": "2026-12-30T19:30:22.796731+08:00",
+ "count": 101,
  "highlight_count": 30,
  "errors": [
   "FTC 美国联邦贸易委员会: HTTP Error 404: Not Found",
@@ -8,6 +8,29 @@
   "Google News: HTTP Error 429: Too Many Requests"
  ],
  "items": [
+  {
+   "title": "网友呼吁就Claude Desktop违规收集设备数据行为向欧盟监管机构发起GDPR投诉",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593192.htm",
+   "summary": "就 Claude Desktop 内置加密检查模块用于收集设备敏感信息的问题，有网友呼吁用户向欧盟监管机构发起 GDPR 投诉。有开源仓库已经罗列如何向监管机构投诉，可供投诉的包括爱尔兰数据保护委员会、美国加州隐私保护委员会和韩国个人信息保护委员会等。 阅读全文",
+   "time": "2026-12-30T11:54:47+08:00",
+   "date": "2026-12-30",
+   "sources": [
+    "cnBeta.COM"
+   ],
+   "region": "国内",
+   "category": "个人信息保护",
+   "heat": 14.1,
+   "hot": true,
+   "tags": [
+    "个人信息",
+    "隐私保护",
+    "GDPR"
+   ],
+   "importance": 10.5,
+   "kw_score": 9.0,
+   "weight": 1.5,
+   "reason": "涉及个人信息处理规则与隐私保护实践，与日常数据合规运营直接相关。"
+  },
   {
    "title": "Berry Bros. $325,000 Data Breach Class Action Settlement",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDLVVYNXB1UzJHdmM2NjMtRlNDb1kwQ0J3cnRoV0w4RG4tRDNFekJjTXNIc1FseXd1VGxBUGRyc0FWYXh5ampsM0xKbnl6MTJ0YWUtUWVGZGRZMlkzMVJ5UHYwNHBxLWtOOXB3ejVzVjdFNlJVWjhrWnhLajM?oc=5",
@@ -19,7 +42,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.4,
+   "heat": 11.0,
    "hot": true,
    "tags": [
     "class action",
@@ -42,8 +65,8 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.4,
-   "hot": true,
+   "heat": 9.9,
+   "hot": false,
    "tags": [
     "investigation",
     "data breach",
@@ -66,7 +89,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.6,
+   "heat": 9.2,
    "hot": false,
    "tags": [
     "lawsuit"
@@ -87,7 +110,7 @@
    ],
    "region": "国内",
    "category": "执法处罚",
-   "heat": 7.9,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "个人信息"
@@ -96,6 +119,28 @@
    "kw_score": 2.0,
    "weight": 2.0,
    "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
+  },
+  {
+   "title": "Google AI模型代码被盗引发监管担忧 美股科技股与芯片股集体回调",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593266.htm",
+   "summary": "12月30日，据彭博社报道，谷歌AI模型代码被盗引发市场对网络安全及人工智能监管的担忧，加之美国国债收益率上升，美股三大指数周二集体收跌。谷歌母公司Alphabet领跌大型科技股，芯片股也普遍承压。 阅读全文",
+   "time": "2026-12-30T15:23:51+08:00",
+   "date": "2026-12-30",
+   "sources": [
+    "cnBeta.COM"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 7.3,
+   "hot": false,
+   "tags": [
+    "网络安全",
+    "监管"
+   ],
+   "importance": 3.5,
+   "kw_score": 2.0,
+   "weight": 1.5,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
    "title": "Two more patients sue East Tennessee hospital over alleged data breach",
@@ -108,7 +153,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 7.6,
+   "heat": 7.1,
    "hot": false,
    "tags": [
     "data breach"
@@ -117,6 +162,25 @@
    "kw_score": 2.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "国家数据局披露我国智算规模已达308万PFLOPS",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jeHNzeDJBYmVGaXdialp5ZDYxbUJxc2xRQTBlek1HTS00bmJmbUx2TzdWcjdyZGNqUjlJYVNNZWNaVHNTcnBsZFFiemQ?oc=5",
+   "summary": "",
+   "time": "2026-12-30T18:10:59+08:00",
+   "date": "2026-12-30",
+   "sources": [
+    "www.itsdw.cn"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 5.9,
+   "hot": false,
+   "tags": [],
+   "importance": 2.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
    "title": "Employee Data Under DPDP Act: What Employers Must Fix by May 2027",
@@ -129,7 +193,7 @@
    ],
    "region": "国际",
    "category": "立法监管",
-   "heat": 5.4,
+   "heat": 5.0,
    "hot": false,
    "tags": [],
    "importance": 5.0,
@@ -148,7 +212,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 11.3,
+   "heat": 10.9,
    "hot": true,
    "tags": [
     "class action",
@@ -171,11 +235,11 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.2,
+   "heat": 9.8,
    "hot": false,
    "tags": [
-    "lawsuit",
     "privacy",
+    "lawsuit",
     "FTC"
    ],
    "importance": 10.5,
@@ -194,7 +258,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.3,
+   "heat": 8.9,
    "hot": false,
    "tags": [
     "investigation",
@@ -217,7 +281,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.3,
+   "heat": 8.9,
    "hot": false,
    "tags": [
     "investigation",
@@ -240,7 +304,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.3,
+   "heat": 8.9,
    "hot": false,
    "tags": [
     "investigation",
@@ -263,7 +327,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 9.1,
+   "heat": 8.7,
    "hot": false,
    "tags": [
     "investigation",
@@ -286,7 +350,7 @@
    ],
    "region": "国际",
    "category": "个人信息保护",
-   "heat": 8.2,
+   "heat": 7.8,
    "hot": false,
    "tags": [
     "regulation",
@@ -308,7 +372,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.1,
+   "heat": 7.7,
    "hot": false,
    "tags": [
     "data breach",
@@ -330,7 +394,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 8.0,
+   "heat": 7.6,
    "hot": false,
    "tags": [
     "网络安全",
@@ -352,7 +416,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 7.3,
+   "heat": 6.8,
    "hot": false,
    "tags": [
     "隐私政策",
@@ -361,27 +425,6 @@
    "importance": 4.5,
    "kw_score": 3.0,
    "weight": 1.5,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "深圳“湾数通”数据基础设施：场景牵引、建运一体、链接合作——国家数据局“数据要素×”大赛全国总决赛一等奖项目介绍",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNS25ueUc0OWllNU9qdk1rNUlLRjk0cGQxMzZOc3d6dk1uQ0lweGgyZF9nMFR4RkFPOHBCWE5lR0xTVWdVdVYzQ19wNjd6MFQteXVkTzRWSXdYbmpoM2d4SXFvV3IzZEQ2Ujh6ZUI2OGxDU2FjS0N1YmRzWGRsWk1CbUJtUXRsVkpRanozWENhQTZIeC1RVXNPMUc0TnlDM1UtUk5OVHBmemRNWXQ3OUFFZXQtVmxvU2JBbDJIcUhkaXZVSGNobFk4ZldIWVJtRVpKNVNMZkRnREtnZjFLRkhmMVlKOVF5bmswVGg1bW5sejVPVlRTVGNTRVJoRXhqVnhEWE9F?oc=5",
-   "summary": "",
-   "time": "2026-12-29T13:28:00+08:00",
-   "date": "2026-12-29",
-   "sources": [
-    "智慧城市行业分析"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 6.8,
-   "hot": false,
-   "tags": [
-    "数据要素"
-   ],
-   "importance": 4.0,
-   "kw_score": 2.0,
-   "weight": 2.0,
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
@@ -395,7 +438,7 @@
    ],
    "region": "国内",
    "category": "安全事件",
-   "heat": 6.8,
+   "heat": 6.4,
    "hot": false,
    "tags": [
     "执法"
@@ -404,6 +447,27 @@
    "kw_score": 2.0,
    "weight": 1.5,
    "reason": "数据安全事件通常伴随监管问询与索赔风险，可作为应急响应与合规复盘素材。"
+  },
+  {
+   "title": "深圳“湾数通”数据基础设施：场景牵引、建运一体、链接合作——国家数据局“数据要素×”大赛全国总决赛一等奖项目介绍",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNS25ueUc0OWllNU9qdk1rNUlLRjk0cGQxMzZOc3d6dk1uQ0lweGgyZF9nMFR4RkFPOHBCWE5lR0xTVWdVdVYzQ19wNjd6MFQteXVkTzRWSXdYbmpoM2d4SXFvV3IzZEQ2Ujh6ZUI2OGxDU2FjS0N1YmRzWGRsWk1CbUJtUXRsVkpRanozWENhQTZIeC1RVXNPMUc0TnlDM1UtUk5OVHBmemRNWXQ3OUFFZXQtVmxvU2JBbDJIcUhkaXZVSGNobFk4ZldIWVJtRVpKNVNMZkRnREtnZjFLRkhmMVlKOVF5bmswVGg1bW5sejVPVlRTVGNTRVJoRXhqVnhEWE9F?oc=5",
+   "summary": "",
+   "time": "2026-12-29T13:28:00+08:00",
+   "date": "2026-12-29",
+   "sources": [
+    "智慧城市行业分析"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 6.3,
+   "hot": false,
+   "tags": [
+    "数据要素"
+   ],
+   "importance": 4.0,
+   "kw_score": 2.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
    "title": "韩国个人信息保护委员会：公共部门个人信息保护专职人员规模扩大至1.93倍",
@@ -416,7 +480,7 @@
    ],
    "region": "国内",
    "category": "个人信息保护",
-   "heat": 6.7,
+   "heat": 6.3,
    "hot": false,
    "tags": [
     "个人信息"
@@ -437,7 +501,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.5,
+   "heat": 6.1,
    "hot": false,
    "tags": [
     "仲裁"
@@ -458,7 +522,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.2,
+   "heat": 5.8,
    "hot": false,
    "tags": [
     "仲裁"
@@ -479,7 +543,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.2,
+   "heat": 5.7,
    "hot": false,
    "tags": [
     "settlement"
@@ -500,7 +564,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 6.1,
+   "heat": 5.6,
    "hot": false,
    "tags": [
     "data breach"
@@ -521,7 +585,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 5.6,
+   "heat": 5.2,
    "hot": false,
    "tags": [
     "指南"
@@ -542,7 +606,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 4.5,
+   "heat": 4.0,
    "hot": false,
    "tags": [],
    "importance": 1.5,
@@ -561,7 +625,7 @@
    ],
    "region": "国际",
    "category": "行业实践",
-   "heat": 4.2,
+   "heat": 3.8,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -580,7 +644,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 10.3,
+   "heat": 9.9,
    "hot": false,
    "tags": [
     "仲裁",
@@ -603,7 +667,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 10.0,
+   "heat": 9.5,
    "hot": false,
    "tags": [
     "class action",
@@ -626,7 +690,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 8.0,
+   "heat": 7.5,
    "hot": false,
    "tags": [
     "class action",
@@ -648,7 +712,7 @@
    ],
    "region": "国际",
    "category": "执法处罚",
-   "heat": 7.9,
+   "heat": 7.4,
    "hot": false,
    "tags": [
     "fine",
@@ -658,29 +722,6 @@
    "kw_score": 5.0,
    "weight": 2.0,
    "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
-  },
-  {
-   "title": "韩国个人信息保护委员会发布智能体人工智能隐私指南",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS3hGckE3VGxOeV9MeW5jR0dBdkU4YzhwdUFfYVJla2MwNmYzb19oeFNXakROOUpSZUViRFBuUjVwbTd2UzdRdUNadzJKS2JlNGxwQmpGRHZ0N2F6cml5cUZQblJpRHRMVGlIT0Qya3NKTG1HUm5lb1pUVGZ3NFhQNk5BMUM0bldXVGJ4VA?oc=5",
-   "summary": "",
-   "time": "2026-12-28T10:43:03+08:00",
-   "date": "2026-12-28",
-   "sources": [
-    "Unite.AI"
-   ],
-   "region": "国内",
-   "category": "立法监管",
-   "heat": 7.3,
-   "hot": false,
-   "tags": [
-    "个人信息",
-    "隐私",
-    "指南"
-   ],
-   "importance": 9.0,
-   "kw_score": 4.0,
-   "weight": 2.0,
-   "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
   },
   {
    "title": "IMA携手亚太国际仲裁院（APIAC）达成战略合作，加速区域发展布局",
@@ -694,7 +735,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 7.3,
+   "heat": 6.9,
    "hot": false,
    "tags": [
     "仲裁"
@@ -703,6 +744,29 @@
    "kw_score": 2.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "韩国个人信息保护委员会发布智能体人工智能隐私指南",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS3hGckE3VGxOeV9MeW5jR0dBdkU4YzhwdUFfYVJla2MwNmYzb19oeFNXakROOUpSZUViRFBuUjVwbTd2UzdRdUNadzJKS2JlNGxwQmpGRHZ0N2F6cml5cUZQblJpRHRMVGlIT0Qya3NKTG1HUm5lb1pUVGZ3NFhQNk5BMUM0bldXVGJ4VA?oc=5",
+   "summary": "",
+   "time": "2026-12-28T10:43:03+08:00",
+   "date": "2026-12-28",
+   "sources": [
+    "Unite.AI"
+   ],
+   "region": "国内",
+   "category": "立法监管",
+   "heat": 6.8,
+   "hot": false,
+   "tags": [
+    "个人信息",
+    "指南",
+    "隐私"
+   ],
+   "importance": 9.0,
+   "kw_score": 4.0,
+   "weight": 2.0,
+   "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
   },
   {
    "title": "国家数据局：2027年将深入实施城市数字更新行动_数字快讯",
@@ -717,7 +781,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 7.2,
+   "heat": 6.8,
    "hot": false,
    "tags": [],
    "importance": 6.0,
@@ -736,7 +800,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 6.8,
+   "heat": 6.3,
    "hot": false,
    "tags": [
     "裁决",
@@ -758,7 +822,7 @@
    ],
    "region": "国内",
    "category": "个人信息保护",
-   "heat": 6.1,
+   "heat": 5.6,
    "hot": false,
    "tags": [
     "个人信息",
@@ -780,7 +844,7 @@
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 5.3,
+   "heat": 4.9,
    "hot": false,
    "tags": [
     "仲裁"
@@ -801,7 +865,7 @@
    ],
    "region": "国内",
    "category": "立法监管",
-   "heat": 4.7,
+   "heat": 4.3,
    "hot": false,
    "tags": [
     "征求意见"
@@ -822,7 +886,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 3.2,
+   "heat": 2.8,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -841,7 +905,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 3.2,
+   "heat": 2.7,
    "hot": false,
    "tags": [],
    "importance": 2.0,
@@ -860,12 +924,12 @@
    ],
    "region": "国际",
    "category": "跨境数据",
-   "heat": 14.9,
+   "heat": 14.5,
    "hot": true,
    "tags": [
     "enforcement",
-    "consent",
-    "Schrems"
+    "Schrems",
+    "consent"
    ],
    "importance": 17.5,
    "kw_score": 12.0,
@@ -880,11 +944,11 @@
    "date": "2026-12-27",
    "sources": [
     "ThePaper.cn",
-    "财联社",
+    "证券之星",
     "大河财立方",
+    "财联社",
     "新浪网",
-    "中金在线",
-    "www.itsdw.cn"
+    "中金在线"
    ],
    "region": "国内",
    "category": "立法监管",
@@ -931,7 +995,7 @@
    ],
    "region": "国内",
    "category": "安全事件",
-   "heat": 6.8,
+   "heat": 6.5,
    "hot": false,
    "tags": [
     "个人信息",
@@ -976,7 +1040,7 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 5.1,
+   "heat": 5.0,
    "hot": false,
    "tags": [
     "privacy",
@@ -984,27 +1048,6 @@
    ],
    "importance": 7.5,
    "kw_score": 3.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "立足香港·服务全球：走进北京国际仲裁院香港中心",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9rVnBVd1JweEZqeHFfNEJLWmo3RmEzbDdsUHI4QldKa09DbF9zaU1veHl4RWJaSG9aQTNUeVQtX2E5VmRWX1R5TDJ3?oc=5",
-   "summary": "",
-   "time": "2026-12-27T21:53:35+08:00",
-   "date": "2026-12-27",
-   "sources": [
-    "凤凰网深圳"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 4.6,
-   "hot": false,
-   "tags": [
-    "仲裁"
-   ],
-   "importance": 6.5,
-   "kw_score": 2.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
   },
@@ -1020,7 +1063,7 @@
    ],
    "region": "国内",
    "category": "行业实践",
-   "heat": 4.5,
+   "heat": 4.1,
    "hot": false,
    "tags": [],
    "importance": 4.0,
@@ -1029,17 +1072,17 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
-   "title": "中方刚提国际仲裁申请，第三国已介入冲突意图霸占运河",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnZiSXhRb0hzeDA0SV96TVB6NXBUZElkMHJrZi1tNUVlSGZRSHZxZGQ3UkYwMGJRSE45T1VJMTRoRXJadWhPbnRtQjdEdHMwcTZz?oc=5",
+   "title": "立足香港·服务全球：走进北京国际仲裁院香港中心",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9rVnBVd1JweEZqeHFfNEJLWmo3RmEzbDdsUHI4QldKa09DbF9zaU1veHl4RWJaSG9aQTNUeVQtX2E5VmRWX1R5TDJ3?oc=5",
    "summary": "",
-   "time": "2026-12-27T18:34:41+08:00",
+   "time": "2026-12-27T21:53:35+08:00",
    "date": "2026-12-27",
    "sources": [
-    "网易新闻客户端"
+    "凤凰网深圳"
    ],
    "region": "国内",
    "category": "诉讼仲裁",
-   "heat": 4.4,
+   "heat": 4.1,
    "hot": false,
    "tags": [
     "仲裁"
@@ -1060,12 +1103,33 @@
    ],
    "region": "国际",
    "category": "诉讼仲裁",
-   "heat": 4.4,
+   "heat": 4.0,
    "hot": false,
    "tags": [
     "arbitration"
    ],
    "importance": 9.5,
+   "kw_score": 2.0,
+   "weight": 2.0,
+   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
+  },
+  {
+   "title": "中方刚提国际仲裁申请，第三国已介入冲突意图霸占运河",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnZiSXhRb0hzeDA0SV96TVB6NXBUZElkMHJrZi1tNUVlSGZRSHZxZGQ3UkYwMGJRSE45T1VJMTRoRXJadWhPbnRtQjdEdHMwcTZz?oc=5",
+   "summary": "",
+   "time": "2026-12-27T18:34:41+08:00",
+   "date": "2026-12-27",
+   "sources": [
+    "网易新闻客户端"
+   ],
+   "region": "国内",
+   "category": "诉讼仲裁",
+   "heat": 4.0,
+   "hot": false,
+   "tags": [
+    "仲裁"
+   ],
+   "importance": 6.5,
    "kw_score": 2.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
@@ -1102,7 +1166,7 @@
    ],
    "region": "国内",
    "category": "个人信息保护",
-   "heat": 2.8,
+   "heat": 2.5,
    "hot": false,
    "tags": [
     "隐私"
@@ -1120,44 +1184,6 @@
    "date": "2026-12-27",
    "sources": [
     "国家数据局"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 2.7,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "国家数据局：我国智算规模达308万PFLOPS",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jREM1eUdHd0Zkdkd3eVVCeUkyS2phdlZ2ajNpOFRFYVZzdE15cjdRWElMRjF6aUlYUkd3OEVkcnBlYXJxWnhfeWJGeHg?oc=5",
-   "summary": "",
-   "time": "2026-12-27T18:31:09+08:00",
-   "date": "2026-12-27",
-   "sources": [
-    "www.itsdw.cn"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 2.4,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "国家数据局：加快支持将合法获取的数据用于AI训练、推理",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NUkVYWktGY1pwTHJhZ2VLcEtKcUk1bVJJNFlfUUJ5QU82VjUxd1hLMFZrclYwdHR3aURxc3pIZ1hlTW1VbUpJNXFaTjFMQkVQNWc1ZHF3V2g2ekpXbGtWa1RLbk9aOUhsemI4YU00VzJwZEhRM1FXWVg0TThHQQ?oc=5",
-   "summary": "",
-   "time": "2026-12-27T15:59:35+08:00",
-   "date": "2026-12-27",
-   "sources": [
-    "新浪网"
    ],
    "region": "国内",
    "category": "行业实践",
@@ -1189,6 +1215,25 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
+   "title": "国家数据局：加快支持将合法获取的数据用于AI训练、推理",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NUkVYWktGY1pwTHJhZ2VLcEtKcUk1bVJJNFlfUUJ5QU82VjUxd1hLMFZrclYwdHR3aURxc3pIZ1hlTW1VbUpJNXFaTjFMQkVQNWc1ZHF3V2g2ekpXbGtWa1RLbk9aOUhsemI4YU00VzJwZEhRM1FXWVg0TThHQQ?oc=5",
+   "summary": "",
+   "time": "2026-12-27T15:59:35+08:00",
+   "date": "2026-12-27",
+   "sources": [
+    "新浪网"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 2.0,
+   "hot": false,
+   "tags": [],
+   "importance": 2.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
    "title": "每天 1200 万亿次，词元成了AI 时代的新“货币”|国家数据局|大模型|词元|Token|AI_新浪新闻",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kQy1wQ1V5LUJzYjZtVkFwWHJkSWtCcjB4N180TnZ0Y1otRW9DLUJIRWtkX1JBQWY3WHg0MVBud01HQnBxNlQ4R1ItYnNzaFlsU1NCQUlOemdNOW9lS1JpbDMtRQ?oc=5",
    "summary": "",
@@ -1196,6 +1241,25 @@
    "date": "2026-12-27",
    "sources": [
     "新浪网"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 2.0,
+   "hot": false,
+   "tags": [],
+   "importance": 2.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
+   "title": "国家数据局：我国智算规模达308万PFLOPS",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jREM1eUdHd0Zkdkd3eVVCeUkyS2phdlZ2ajNpOFRFYVZzdE15cjdRWElMRjF6aUlYUkd3OEVkcnBlYXJxWnhfeWJGeHg?oc=5",
+   "summary": "",
+   "time": "2026-12-27T18:31:09+08:00",
+   "date": "2026-12-27",
+   "sources": [
+    "www.itsdw.cn"
    ],
    "region": "国内",
    "category": "行业实践",
@@ -1235,15 +1299,15 @@
   },
   {
    "title": "最高人民法院发布《商事仲裁司法审查年度报告（2025）》",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrcVRBUTljMm43YjVYZ3NqZkY4XzVSdnZhZDJyb1g2VUVNZDJDSlVUZ0FpUFdTeWV5bUxmaFo1UERlWkNZd3d4akI1X0VXbkxUMWFOTURJSjAwUVdoSmwwTA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xNExFdFpGNVc3NWIwYy1TYl9qZ1FhSFM1am1RUV8xay1xcEItQUFLZ1JjZzB5WDNxODVyeEo5ZW5JLXpUcWdmVjFJckJLMUxwS20yZWFFVFNUMHg5dVE?oc=5",
    "summary": "",
    "time": "2026-12-26T14:00:29+08:00",
    "date": "2026-12-26",
    "sources": [
-    "证券之星",
     "京报网",
-    "网易新闻客户端",
-    "富途牛牛"
+    "手机网易网",
+    "富途牛牛",
+    "网易新闻客户端"
    ],
    "region": "国内",
    "category": "诉讼仲裁",
@@ -1260,15 +1324,15 @@
   },
   {
    "title": "最高人民法院发布《商事仲裁司法审查年度报告（2025）》",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xNExFdFpGNVc3NWIwYy1TYl9qZ1FhSFM1am1RUV8xay1xcEItQUFLZ1JjZzB5WDNxODVyeEo5ZW5JLXpUcWdmVjFJckJLMUxwS20yZWFFVFNUMHg5dVE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrcVRBUTljMm43YjVYZ3NqZkY4XzVSdnZhZDJyb1g2VUVNZDJDSlVUZ0FpUFdTeWV5bUxmaFo1UERlWkNZd3d4akI1X0VXbkxUMWFOTURJSjAwUVdoSmwwTA?oc=5",
    "summary": "",
    "time": "2026-12-26T14:00:29+08:00",
    "date": "2026-12-26",
    "sources": [
+    "证券之星",
     "京报网",
-    "手机网易网",
-    "富途牛牛",
-    "网易新闻客户端"
+    "网易新闻客户端",
+    "富途牛牛"
    ],
    "region": "国内",
    "category": "诉讼仲裁",
@@ -1419,6 +1483,26 @@
    "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
+   "title": "国家数据局：2027年将深入实施城市数字更新行动",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xSkk5ajJUN1NoVHhUTDNiNVFncE1NdUZtSWE4RWJxdnRLQzVNQktab1NIZWFaN2NMeDhnOXExNFA1U3NRYWRXVmRIc3hpS3JjVWhB?oc=5",
+   "summary": "",
+   "time": "2026-12-26T13:21:04+08:00",
+   "date": "2026-12-26",
+   "sources": [
+    "大河财立方",
+    "www.itsdw.cn"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 4.0,
+   "hot": false,
+   "tags": [],
+   "importance": 4.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
+  },
+  {
    "title": "Morocco Contests USD150M Arbitration Award To Al Amoudi’s Firm",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rWlN4cjBWVDVPTVJSOUJYRjRtcExmMnIyS0xxUTJHTVg3NkRWaGdHRVBaWTRCbGxNck94ZjlGT3BVUHZXVHBxaXRZYnVUWUtoT0ZsRg?oc=5",
    "summary": "",
@@ -1438,46 +1522,6 @@
    "kw_score": 2.0,
    "weight": 2.0,
    "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "国家数据局：2027年将深入实施城市数字更新行动",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MYXZMNzloQS1ocGU1bmhWazIwSGNreTJGS1BsLWhBeDVwdDB4LTZuU2RRSG1mTC02QXM4N1g4eEZtV25MU0VueWwxNTk4bnZ5OGpYaDZrTVBuTkUtR20yaDVnRV9KaDdzY0E?oc=5",
-   "summary": "",
-   "time": "2026-12-26T13:21:04+08:00",
-   "date": "2026-12-26",
-   "sources": [
-    "紫牛新闻",
-    "www.itsdw.cn"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [],
-   "importance": 4.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "国家数据局：2027年将深入实施城市数字更新行动",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xSkk5ajJUN1NoVHhUTDNiNVFncE1NdUZtSWE4RWJxdnRLQzVNQktab1NIZWFaN2NMeDhnOXExNFA1U3NRYWRXVmRIc3hpS3JjVWhB?oc=5",
-   "summary": "",
-   "time": "2026-12-26T13:21:04+08:00",
-   "date": "2026-12-26",
-   "sources": [
-    "大河财立方",
-    "www.itsdw.cn"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 4.0,
-   "hot": false,
-   "tags": [],
-   "importance": 4.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
    "title": "国家数据局：2027年将深化全国一体化数据市场建设",
@@ -1519,6 +1563,25 @@
    "kw_score": 2.0,
    "weight": 1.5,
    "reason": "监管执法动态，反映当前执法重点与尺度，可对照排查自身合规风险。"
+  },
+  {
+   "title": "国家数据局：2027年将深入实施城市数字更新行动",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MYXZMNzloQS1ocGU1bmhWazIwSGNreTJGS1BsLWhBeDVwdDB4LTZuU2RRSG1mTC02QXM4N1g4eEZtV25MU0VueWwxNTk4bnZ5OGpYaDZrTVBuTkUtR20yaDVnRV9KaDdzY0E?oc=5",
+   "summary": "",
+   "time": "2026-12-26T11:51:00+08:00",
+   "date": "2026-12-26",
+   "sources": [
+    "紫牛新闻"
+   ],
+   "region": "国内",
+   "category": "行业实践",
+   "heat": 2.0,
+   "hot": false,
+   "tags": [],
+   "importance": 2.0,
+   "kw_score": 0.0,
+   "weight": 2.0,
+   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   },
   {
    "title": "国家数据局：2027年我国将加快构建词元计量计费标准体系，拓展词元服务消费",
@@ -2116,104 +2179,6 @@
    "kw_score": 0.0,
    "weight": 2.0,
    "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
-  },
-  {
-   "title": "海南披露商事仲裁与调解阶段性数据",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MNHpBVzdyLW8wbzl6cEhZVC1BSXdsUU5lYnpVaUJlelpsdEtDX0VLOFp4ZVFJb3pXNm1DM0o2d01nVHZzRklaZFlVZ3dhWkVscmRUM0ZQT25jd045WDdYRjlCSW14T2hF?oc=5",
-   "summary": "",
-   "time": "2026-12-23T17:07:50+08:00",
-   "date": "2026-12-23",
-   "sources": [
-    "中国新闻网",
-    "新浪财经"
-   ],
-   "region": "国内",
-   "category": "诉讼仲裁",
-   "heat": 6.0,
-   "hot": false,
-   "tags": [
-    "仲裁"
-   ],
-   "importance": 8.5,
-   "kw_score": 2.0,
-   "weight": 2.0,
-   "reason": "典型争议解决案例，裁判口径与程序策略对类案处理具有参考价值。"
-  },
-  {
-   "title": "国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHMVhYZ3RPVFltY0tSbGhwakNBaFJHblBaY3E4Z1BHbHdVREhxQ2NLanh5WDZEWVc2ejR6SV9WVVlLS25iTnFkMXMyTjU4M1dCaGNDeWcxeGRkSlZkZGlVRA?oc=5",
-   "summary": "",
-   "time": "2026-12-23T13:35:45+08:00",
-   "date": "2026-12-23",
-   "sources": [
-    "信息化观察网"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 2.0,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "国家发展改革委国家数据局关于开展数据赋能服务业扩能提质行动的通知：4项行动16项重点任务",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOREJhRWI0NlYxWllOQ1FvTmlXRVo1TFpJbTdQV0ltTGh6bmtpTmR2UElTU0REeWhkYm5IdDl6T1lUT3dnU0FRbnhkVGVuNGtTczV4dmF0TFJQT01aQkVlWXBra181YzBpQWpLTzBUOWFJdmtpNjVOcVFoalB5N09OTW9rd1lfenRSVnpoc0Jnd1p1MS1ETHNRYzQ3V2tVc2Q5UXc1TGVZTWVObTVRQ0tWNA?oc=5",
-   "summary": "",
-   "time": "2026-12-23T16:18:00+08:00",
-   "date": "2026-12-23",
-   "sources": [
-    "智慧城市行业分析"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 2.0,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
-  },
-  {
-   "title": "国家发改委与国家数据局发文部署医疗数智化建设",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2QUl5Z2N6NGdadHd2cWt2enFZYTRxakFBUFp6WmMwajRTalNtc3RITmVmMmVNeWdnaXUyNHlZOGFZZzgtb2RZVXMtQzRJWVhTc3dKQzNBUFJ6YUZ1WWJGRQ?oc=5",
-   "summary": "",
-   "time": "2026-12-23T17:34:29+08:00",
-   "date": "2026-12-23",
-   "sources": [
-    "www.sdenews.cn"
-   ],
-   "region": "国内",
-   "category": "立法监管",
-   "heat": 2.0,
-   "hot": false,
-   "tags": [],
-   "importance": 5.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "立法/监管新动向，可能调整合规义务边界，建议跟进后续落地细则。"
-  },
-  {
-   "title": "数据也能“换订单、换服务、换模型”！国家发改委、国家数据局启动数据赋能服务业扩能提质行动",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLZUFlVHRTSE9rNzBHTUkwdUF5Z3RxSmFIUmhUSzAzSlBvM3hKdW5ya0ZZMTk1WUh5RnQ4MVhfbnJYQkJZODI2N2lSdTBUV3NfYmQ2SVJPckNTWXExZkdyVWhDb2g?oc=5",
-   "summary": "",
-   "time": "2026-12-23T18:25:00+08:00",
-   "date": "2026-12-23",
-   "sources": [
-    "新京报"
-   ],
-   "region": "国内",
-   "category": "行业实践",
-   "heat": 2.0,
-   "hot": false,
-   "tags": [],
-   "importance": 2.0,
-   "kw_score": 0.0,
-   "weight": 2.0,
-   "reason": "行业合规实践动态，可作为制度建设与对标参考。"
   }
  ],
  "highlights": {
@@ -2275,12 +2240,12 @@
     ],
     "region": "国际",
     "category": "跨境数据",
-    "heat": 14.9,
+    "heat": 14.5,
     "hot": true,
     "tags": [
      "enforcement",
-     "consent",
-     "Schrems"
+     "Schrems",
+     "consent"
     ],
     "importance": 17.5,
     "kw_score": 12.0,
@@ -2479,11 +2444,11 @@
     "date": "2026-12-27",
     "sources": [
      "ThePaper.cn",
-     "财联社",
+     "证券之星",
      "大河财立方",
+     "财联社",
      "新浪网",
-     "中金在线",
-     "www.itsdw.cn"
+     "中金在线"
     ],
     "region": "国内",
     "category": "立法监管",
